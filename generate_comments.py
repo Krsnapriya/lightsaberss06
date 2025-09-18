@@ -21,8 +21,8 @@ except Exception:
 
 # === CONFIG ===
 NUM_COMMENTS = 100
-BILLS_FILE = Path("bills.json")
-OUTPUT_FILE = Path("comments_v2.json")
+BILLS_FILE = Path("2nd_bill.json")
+OUTPUT_FILE = Path("2ndbill_comments.json")
 
 STAKEHOLDER_TYPES = ["industry", "citizen", "ngo", "law_firm", "academic", "government_body"]
 PRIMARY_STANCES = ["support", "oppose", "amendment_proposed", "implementation_concern", "clarification_requested"]
@@ -82,20 +82,91 @@ NUANCE_FRACTION = 0.13
 
 # === helpers ===
 
-def load_bills():
-    with open(BILLS_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+def load_bills(path: Path = BILLS_FILE):
+    """
+    Load bills.json and normalize to a list of bill dicts.
+    Accepts either:
+      - a JSON array of bills (list)
+      - a JSON object mapping bill_id -> bill object (dict)
+    If keys were bill_ids and bill objects lack 'bill_id', we inject it.
+    """
+    if not path.exists():
+        raise FileNotFoundError(f"{path} not found. Place bills.json in the same folder as this script.")
+    with open(path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    # Normalize different possible shapes into a list of bill dicts
+    if isinstance(data, dict):
+        # If the JSON is { "PS25035-B001": { ...bill... }, ... }
+        bills = []
+        for key, val in data.items():
+            if isinstance(val, dict):
+                # ensure bill_id exists
+                if "bill_id" not in val or not val.get("bill_id"):
+                    val["bill_id"] = str(key)
+                bills.append(val)
+            else:
+                # val is not a dict (unlikely) — convert to a minimal dict
+                bills.append({"bill_id": str(key), "raw": val})
+    elif isinstance(data, list):
+        bills = data
+    else:
+        raise ValueError("Unexpected bills.json structure: expected list or dict.")
+
+    if not bills:
+        raise ValueError("No bills found in bills.json")
+
+    return bills
 
 def choose_clause(bill, prob_null=0.18):
     if not bill.get("clauses"):
         return None
     return None if random.random() < prob_null else random.choice(bill["clauses"])
 
+
+def _parse_published_date_safe(published):
+    """
+    Try to turn various published_date shapes into a datetime.
+    If missing or unparseable, return current datetime as fallback.
+    """
+    if not published:
+        return datetime.datetime.now()
+    # If already a datetime object
+    if isinstance(published, datetime.datetime):
+        return published
+    # If it's numeric (unix ts)
+    if isinstance(published, (int, float)):
+        try:
+            return datetime.datetime.fromtimestamp(published)
+        except Exception:
+            return datetime.datetime.now()
+    # Otherwise try to parse string-ish values
+    s = str(published).strip()
+    # Common ISO forms will be handled by fromisoformat
+    try:
+        # Python's fromisoformat accepts YYYY-MM-DD and many ISO variants
+        return datetime.datetime.fromisoformat(s)
+    except Exception:
+        pass
+    # Try a couple common fallbacks
+    for fmt in ("%Y-%m-%d", "%d-%m-%Y", "%Y/%m/%d", "%d/%m/%Y"):
+        try:
+            return datetime.datetime.strptime(s, fmt)
+        except Exception:
+            continue
+    # Last resort: now
+    return datetime.datetime.now()
+
 def iso_ts_within_7_days(published_date):
-    base = datetime.datetime.fromisoformat(published_date)
-    delta_days = random.randint(0,6)
-    delta_secs = random.randint(0, 86399)
-    return (base + datetime.timedelta(days=delta_days, seconds=delta_secs)).isoformat()
+    """
+    Return an ISO8601 timestamp within 0-6 days after published_date.
+    If published_date missing or invalid, use now() as base.
+    """
+    base = _parse_published_date_safe(published_date)
+    days = random.randint(0, 6)
+    secs = random.randint(0, 86399)
+    ts = base + datetime.timedelta(days=days, seconds=secs)
+    return ts.isoformat()
 
 def maybe_hinglish(sent, intensity=0.3):
     # intensity = probability of insertion and how many snippets to insert
@@ -211,7 +282,7 @@ def persona_sentence(stakeholder, stance, clause=None):
 def generate_comment_obj(counter, bill, primary_stance, stakeholder):
     clause = choose_clause(bill)
     clause_ref = clause["clause_id"] if clause else None
-    ts = iso_ts_within_7_days(bill["published_date"])
+    ts = iso_ts_within_7_days(bill.get("published_date"))
     # decide if nuanced (add hedge sentence with other stance)
     is_nuanced = random.random() < NUANCE_FRACTION
     # build 1-3 sentences
