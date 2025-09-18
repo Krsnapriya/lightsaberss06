@@ -1,0 +1,902 @@
+[
+  {
+    "comment_id": "B008-COM001",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-05T10:22:15Z",
+    "stakeholder_type": "industry",
+    "full_text": "The requirement for periodic safety update reports will substantially increase the compliance burden on manufacturers, especially for products with a long and safe market history.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM002",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-05T11:45:03Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Mandatory reporting of adverse events is a critical step towards patient safety. We strongly support this clause as it will help in quickly identifying faulty devices.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM003",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-05T14:18:30Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "We propose an amendment to Clause 3: Penalties should be graded based on the severity of the non-compliance and the risk classification of the device involved.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM004",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-06T09:05:55Z",
+    "stakeholder_type": "industry",
+    "full_text": "The exemption for small enterprises is welcome, but 'low-risk' needs a clearer, more objective definition to avoid ambiguity during implementation.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM005",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-06T12:33:01Z",
+    "stakeholder_type": "academic",
+    "full_text": "Publishing anonymized surveillance summaries is excellent for research and public health analysis. This will build a valuable national dataset.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM006",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-06T15:01:47Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Yeh bill bahut zaroori hai. Medical device companies ko responsible banana hi padega for patient safety.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM007",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-06T18:20:11Z",
+    "stakeholder_type": "industry",
+    "full_text": "Establishing new post-market surveillance systems will require significant capital investment and technical expertise, which may not be feasible for all players.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM008",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-07T10:11:34Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The phrase 'stipulated timeframes' is vague. We recommend amending Clause 2 to specify 'within 72 hours for serious events and 15 days for others'.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM009",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-07T11:59:59Z",
+    "stakeholder_type": "industry",
+    "full_text": "The threat of product recalls for reporting failures is disproportionate and could disrupt supply chains for essential medical devices.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM010",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-07T13:40:21Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Exempting any device, even if low-risk, from surveillance sets a dangerous precedent. All devices should have some level of mandatory post-market oversight.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM011",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-07T16:05:13Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The central authority will need a significant budget and manpower increase to effectively process and act upon the reports mandated by this bill.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM012",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-07T17:30:45Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Public reports are good, but will they be easy for a common person to understand and use?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM013",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-08T09:15:22Z",
+    "stakeholder_type": "industry",
+    "full_text": "The requirement for post-market surveillance aligns with global best practices and will improve the reputation of the Indian medical device industry.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM014",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-08T10:00:01Z",
+    "stakeholder_type": "industry",
+    "full_text": "Root-cause analysis for every significant event is impractical. Root cause can be complex and multifactorial, often requiring months of investigation.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM015",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-08T11:23:45Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Penalties for non-compliance are essential. Without strong deterrents, companies may neglect their reporting duties.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM016",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-08T12:45:10Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "We propose Clause 4 be amended to require small enterprises to still report serious adverse events, even if they follow an abridged surveillance schedule.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM017",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-08T14:55:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "This bill is a reactive framework. A proactive, risk-based surveillance model would be more effective in preventing incidents rather than just reporting them.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM018",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-08T16:10:33Z",
+    "stakeholder_type": "industry",
+    "full_text": "Saare importers ko bhi same rules follow karne honge ya sirf manufacturers ke liye hai? This needs to be crystal clear.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM019",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-08T18:00:51Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Ensuring data is properly anonymized before publication as per Clause 5 presents a significant technical and procedural challenge to prevent re-identification.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM020",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-09T09:30:18Z",
+    "stakeholder_type": "citizen",
+    "full_text": "I fully support this bill. As a patient who has used multiple medical devices, this brings a sense of security.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM021",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-09T10:45:29Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The requirement for a 'mitigation plan' with every adverse event report seems premature. A plan can only be formulated after a thorough investigation.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM022",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-09T11:20:05Z",
+    "stakeholder_type": "industry",
+    "full_text": "We propose an amendment to Clause 3 that allows for a 'safe harbor' provision for companies that self-report issues and take prompt corrective action.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM023",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-09T13:00:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Small enterprises ke liye yeh exemption critical hai. Iske bina, many small innovators will shut down.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM024",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-09T14:33:21Z",
+    "stakeholder_type": "academic",
+    "full_text": "Will the raw anonymized data be available to academic institutions for research purposes upon request? This should be clarified.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM025",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-09T16:40:55Z",
+    "stakeholder_type": "ngo",
+    "full_text": "The bill focuses heavily on manufacturers. It should also include provisions for mandatory reporting of adverse events by hospitals and clinicians.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM026",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-09T18:11:43Z",
+    "stakeholder_type": "industry",
+    "full_text": "Submitting periodic reports is fine, but the format and data points required must be standardized to prevent administrative chaos.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM027",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-10T09:05:14Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Thank God for this rule. Companies must be held accountable if their device causes harm.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM028",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-10T10:12:36Z",
+    "stakeholder_type": "industry",
+    "full_text": "The penalties mentioned in Clause 3 are excessive and will lead to defensive practices rather than transparent reporting.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM029",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-10T11:48:19Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The process for granting 'ministerial approval' for abridged schedules under Clause 4 needs to be transparent and rule-based to prevent misuse.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM030",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-10T13:22:08Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The bill lacks a clear definition of a 'medical device importer' and their specific liabilities versus a manufacturer.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM031",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-10T15:01:49Z",
+    "stakeholder_type": "industry",
+    "full_text": "This whole surveillance system feels like an overreach. Hum pehle se hi internal quality checks karte hain.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM032",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-10T16:30:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Clause 2 is a positive step. Data from root-cause analyses will be invaluable for improving future device designs and engineering.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM033",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-10T17:55:23Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "We propose an amendment to Clause 3 to create an appeals process for penalties and recall orders issued by the authority.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM034",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-10T18:10:47Z",
+    "stakeholder_type": "ngo",
+    "full_text": "The transparency provided by Clause 5 will empower patients and doctors to make more informed choices about the devices they use and recommend.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM035",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-11T09:25:11Z",
+    "stakeholder_type": "industry",
+    "full_text": "This bill will stifle innovation in the medtech sector by creating excessive regulatory hurdles for new products.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM036",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-11T10:35:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "How will the data from these surveillance systems integrate with our existing drug and pharmacovigilance databases?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM037",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-11T11:15:55Z",
+    "stakeholder_type": "industry",
+    "full_text": "Adverse event reporting theek hai, but root-cause analysis har case mein possible nahi. Kabhi patient ki condition, kabhi user error bhi hota hai.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM038",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-11T12:05:30Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Clarification needed: Does 'micro and small enterprises' refer to the definition under the MSME Development Act, 2006?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM039",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-11T14:20:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Yearly report is too slow. Can we have a live, public dashboard of device complaints?",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM040",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-11T15:45:12Z",
+    "stakeholder_type": "academic",
+    "full_text": "The bill correctly identifies a major gap in our country's regulatory framework for medical devices. It is a necessary and welcome legislation.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM041",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-12T09:00:21Z",
+    "stakeholder_type": "industry",
+    "full_text": "The cost of implementing these extensive surveillance systems will ultimately be passed on to the consumer, making healthcare more expensive.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM042",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-12T10:18:46Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Clause 3 is very important. Product recalls must be swift and decisive when a device is found to be harmful.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM043",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-12T11:30:15Z",
+    "stakeholder_type": "industry",
+    "full_text": "The exemption is good, but we propose an amendment to make it an automatic exemption based on turnover, rather than requiring ministerial approval.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM044",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-12T12:40:51Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Does this bill apply retroactively to devices already on the market, or only to new devices approved after the bill becomes law?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM045",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-12T13:55:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "A centralized digital portal will be necessary to manage the submission and review of safety update reports. This will require a major IT infrastructure project.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM046",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-05T18:00:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Har chote issue ko 'significant adverse event' maan liya toh kaam hi nahi kar payenge. Definition should be very specific to life-threatening situations.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM047",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-06T10:10:10Z",
+    "stakeholder_type": "academic",
+    "full_text": "Excellent proposal in Clause 5. This data will be a goldmine for longitudinal studies on device performance and patient outcomes.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM048",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-07T19:00:25Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Companies ko fine lagana sahi hai agar woh problem report nahi karte. Unki galti ki sazaa patient ko kyu mile?",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM049",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-08T20:20:20Z",
+    "stakeholder_type": "ngo",
+    "full_text": "We strongly oppose Clause 4. A patient's safety should not depend on the size of the company that made the device.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM050",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-09T21:30:30Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The bill should include a whistleblower protection clause for employees who report non-compliance or safety issues within their companies.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM051",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-10T22:00:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "The requirement for a full surveillance system for each device is redundant. A system based on device family should be sufficient and less burdensome.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM052",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-11T23:59:59Z",
+    "stakeholder_type": "government_body",
+    "full_text": "We are concerned about our capacity to verify the root-cause analyses submitted by manufacturers. This would require highly specialized technical teams.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM053",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-12T14:14:14Z",
+    "stakeholder_type": "industry",
+    "full_text": "This legislation will make Indian manufacturers uncompetitive compared to importers from countries with laxer post-market regulations.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM054",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-05T12:12:12Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Could the authority clarify if 'penalties' include the possibility of criminal proceedings against company officers, or if they are purely monetary?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM055",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-06T13:13:13Z",
+    "stakeholder_type": "ngo",
+    "full_text": "This is a landmark bill for public health in India. We wholeheartedly support its swift passage and implementation.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM056",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-07T14:14:14Z",
+    "stakeholder_type": "industry",
+    "full_text": "The term 'periodic' in Clause 1 is not defined. We propose this be amended to 'annual' for stable devices and 'biannual' for new or high-risk devices.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM057",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-08T15:15:15Z",
+    "stakeholder_type": "academic",
+    "full_text": "Over-reporting of minor incidents could create statistical noise, making it difficult to identify genuine safety signals from the data.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM058",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-09T16:16:16Z",
+    "stakeholder_type": "industry",
+    "full_text": "Is exemption for small enterprise permanent ya time-bound? This is not clear from the text.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM059",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-10T17:17:17Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Why was this not done years ago? So many people have suffered due to faulty implants and devices.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM060",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-11T18:18:18Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "We oppose the blanket requirement of surveillance for all devices. A risk-based approach, as followed by the FDA and EU, would be more efficient.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM061",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-12T19:19:19Z",
+    "stakeholder_type": "industry",
+    "full_text": "Forcing a product recall is a very big step. Iske liye ek independent technical committee honi chahiye, not just the authority.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM062",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-05T20:20:20Z",
+    "stakeholder_type": "ngo",
+    "full_text": "The annual summaries in Clause 5 should also include actions taken by the authority against non-compliant companies to ensure accountability.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM063",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-06T21:21:21Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The implementation timeline for this bill needs to be realistic, with a phased rollout to allow industry and regulators time to adapt.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM064",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-07T22:22:22Z",
+    "stakeholder_type": "industry",
+    "full_text": "The mandate for root-cause analysis and mitigation plans with initial reporting is an impossible timeline. Yeh sab detailed investigation ke baad hi ho sakta hai.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM065",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-08T08:08:08Z",
+    "stakeholder_type": "academic",
+    "full_text": "This legislation will encourage a culture of safety and continuous improvement within the medical device industry, which is a very positive outcome.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM066",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-09T09:09:09Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "We oppose Clause 4. The risk to a patient is determined by the device, not the size of the manufacturer's balance sheet. This distinction is illogical.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM067",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-10T10:10:10Z",
+    "stakeholder_type": "citizen",
+    "full_text": "I hope the government has a simple way for patients like me to report problems with our devices directly.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM068",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-11T11:11:11Z",
+    "stakeholder_type": "industry",
+    "full_text": "Corrective action plan ko regulator approval chahiye? This will cause unnecessary delays in fixing problems. We should be trusted to act responsibly.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM069",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-12T12:12:12Z",
+    "stakeholder_type": "ngo",
+    "full_text": "We support the bill but propose an amendment to establish a compensation fund for patients harmed by faulty medical devices.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM070",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-05T13:13:13Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "How will trade secrets and proprietary information be protected in the anonymized surveillance summaries published by the authority?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM071",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-06T14:14:14Z",
+    "stakeholder_type": "industry",
+    "full_text": "Submitting safety reports is a standard global practice. This clause just brings India in line with international standards.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM072",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-07T15:15:15Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Adverse event reporting should be mandatory and immediate. No excuses.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM073",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-08T16:16:16Z",
+    "stakeholder_type": "industry",
+    "full_text": "Instead of full exemption, we propose Clause 4 be amended to provide subsidies or grants for small enterprises to help them meet compliance costs.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM074",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-09T17:17:17Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Coordination between the central authority and state-level drug controllers will be critical for effective enforcement of this bill on the ground.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM075",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-10T18:18:18Z",
+    "stakeholder_type": "industry",
+    "full_text": "Failure to report aur failure to take corrective action, in dono ke liye penalties alag alag honi chahiye. They are not the same level of offense.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM076",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-11T19:19:19Z",
+    "stakeholder_type": "academic",
+    "full_text": "The bill's focus on post-market is correct, as pre-market trials cannot predict all potential real-world issues with medical devices.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM077",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-12T20:20:20Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "We oppose the mandatory submission of mitigation plans. This could be interpreted as an admission of fault, creating legal liabilities for the manufacturer.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM078",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-05T21:21:21Z",
+    "stakeholder_type": "industry",
+    "full_text": "Public procurement bodies might misinterpret the annual summaries and unfairly blacklist companies based on incomplete data. This is a major concern.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM079",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-06T22:22:22Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Choti company ho ya badi, device toh body mein hi jaata hai. No exemption should be given for safety.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM080",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-07T23:23:23Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Overall, the bill lacks clarity on data privacy standards for the patient data collected during post-market surveillance.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM081",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-08T01:01:01Z",
+    "stakeholder_type": "industry",
+    "full_text": "We propose an amendment to Clause 1 to allow third-party certified agencies to conduct surveillance audits, reducing the direct burden on the authority.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM082",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-09T02:02:02Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Clause 2 is the heart of this bill. Timely reporting is non-negotiable for patient safety.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM083",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-10T03:03:03Z",
+    "stakeholder_type": "academic",
+    "full_text": "The threat of recalls in Clause 3, while necessary, could lead to under-reporting by companies fearing the economic consequences.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM084",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-11T04:04:04Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Finally, the government is taking our health seriously. Fully support this move.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM085",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-12T05:05:05Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Clarification needed: Will the ministry provide the technical guidelines and standards for the 'abridged surveillance schedule' mentioned in Clause 4?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM086",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-05T06:06:06Z",
+    "stakeholder_type": "industry",
+    "full_text": "This clause is too vague. 'Periodic safety update reports' - what period? What format? It's impossible to comply with an undefined requirement.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM087",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-06T07:07:07Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Public report is a great idea. Hum logon ko bhi pata chalna chahiye ki kaun si device safe hai.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM088",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-07T08:08:08Z",
+    "stakeholder_type": "industry",
+    "full_text": "The entire bill seems to have been drafted without consulting the industry. The compliance expectations are completely unrealistic.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM089",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-08T09:10:11Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "We propose Clause 2 is amended to align the definition of 'significant adverse event' with the one used by the Global Harmonization Task Force (GHTF).",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM090",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-09T10:11:12Z",
+    "stakeholder_type": "industry",
+    "full_text": "Penalties for non-compliance are understandable, but they should not be so harsh as to bankrupt a company over a procedural error.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM091",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-10T11:12:13Z",
+    "stakeholder_type": "ngo",
+    "full_text": "We are deeply concerned about the exemption in Clause 4. It creates a two-tier safety system, which is unethical.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM092",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-11T12:13:14Z",
+    "stakeholder_type": "academic",
+    "full_text": "The capacity building for regulators to understand and evaluate complex device reports is a major implementation hurdle that needs to be addressed.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM093",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-12T13:14:15Z",
+    "stakeholder_type": "government_body",
+    "full_text": "We support the publication of summaries. This will foster public trust and demonstrate the effectiveness of our regulatory oversight.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM094",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-05T14:15:16Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Clarification is needed on whether data from international post-market surveillance can be used to satisfy the requirements of Clause 1 for imported devices.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM095",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-06T15:16:17Z",
+    "stakeholder_type": "industry",
+    "full_text": "Root-cause analysis and mitigation plan ka bojh manufacturer par daalna theek nahi hai, jab issue hospital ya doctor ki galti se ho.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM096",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-07T16:17:18Z",
+    "stakeholder_type": "ngo",
+    "full_text": "We propose an amendment to Clause 3 to make the penalties higher for repeat offenders.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM097",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-08T17:18:19Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Der aaye durust aaye. This is a very good bill for all of us.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM098",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-09T18:19:20Z",
+    "stakeholder_type": "industry",
+    "full_text": "Supporting the exemption for MSMEs in Clause 4 is crucial for the 'Make in India' initiative in the medtech space.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM099",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-10T19:20:21Z",
+    "stakeholder_type": "academic",
+    "full_text": "Anonymized summaries are useful, but Clause 5 should be amended to mandate the sharing of detailed, de-identified data with academic researchers under strict data use agreements.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM100",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-11T20:21:22Z",
+    "stakeholder_type": "industry",
+    "full_text": "Establishing a whole new surveillance system is a logistical nightmare. Can we not just augment our existing quality management systems?",
+    "stance": "implementation_concern"
+  }
+]
