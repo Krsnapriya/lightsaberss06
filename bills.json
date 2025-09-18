@@ -1,0 +1,404 @@
+[
+{
+"bill_id": "PS25035-B001",
+"title": "Corporate Digital Disclosure and Accountability Bill",
+"ministry": "Ministry of Corporate Affairs",
+"published_date": "2023-07-12",
+"summary": "Establishes mandatory standardized digital disclosure requirements for companies and strengthens accountability mechanisms for corporate filings.",
+"clauses": [
+{
+"clause_id": "PS25035-B001-C1",
+"clause_number": "1",
+"clause_text": "All companies incorporated in India shall submit annual financial statements and material disclosures through the national corporate digital registry in a standardized machine-readable format.",
+"keywords": ["disclosure", "digital registry", "reporting"]
+},
+{
+"clause_id": "PS25035-B001-C2",
+"clause_number": "2",
+"clause_text": "Companies shall maintain records of data provenance and implement access controls to ensure integrity and auditability of submitted information.",
+"keywords": ["data integrity", "access control", "audit"]
+},
+{
+"clause_id": "PS25035-B001-C3",
+"clause_number": "3",
+"clause_text": "Non-compliance with filing standards shall attract administrative penalties proportionate to company turnover and repeated offences may result in officer-level disqualification.",
+"keywords": ["penalty", "compliance", "officer disqualification"]
+},
+{
+"clause_id": "PS25035-B001-C4",
+"clause_number": "4",
+"clause_text": "Companies below a prescribed threshold by turnover or employee count shall be eligible for phased compliance timelines as provided by the registrar.",
+"keywords": ["exemption", "threshold", "phased compliance"]
+},
+{
+"clause_id": "PS25035-B001-C5",
+"clause_number": "5",
+"clause_text": "The registrar shall publish quarterly compliance reports and maintain a public index of firms with unresolved reporting obligations.",
+"keywords": ["reporting", "public index", "transparency"]
+}
+],
+"tags": ["corporate governance", "digitalization"],
+"expected_impact": "Improves transparency of corporate filings and reduces manual reconciliation costs for regulators and stakeholders.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B002",
+"title": "Road Freight Safety and Electronic Logging Bill",
+"ministry": "Ministry of Road Transport",
+"published_date": "2021-11-03",
+"summary": "Mandates electronic logging and safety systems for commercial freight vehicles to enhance road safety and enforce driver hours limits.",
+"clauses": [
+{
+"clause_id": "PS25035-B002-C1",
+"clause_number": "1",
+"clause_text": "All heavy commercial freight vehicles operating on national and state highways must be fitted with approved electronic logging devices to record driver hours and vehicle telemetry.",
+"keywords": ["electronic logging", "telemetry", "vehicle equipment"]
+},
+{
+"clause_id": "PS25035-B002-C2",
+"clause_number": "2",
+"clause_text": "Operators shall ensure drivers do not exceed statutory driving hours; breaches shall result in fines and temporary suspension of operating permits.",
+"keywords": ["penalty", "driving hours", "operating permits"]
+},
+{
+"clause_id": "PS25035-B002-C3",
+"clause_number": "3",
+"clause_text": "Transport companies must submit monthly aggregate compliance summaries electronically to the transport authority.",
+"keywords": ["reporting", "monthly summary", "authority"]
+},
+{
+"clause_id": "PS25035-B002-C4",
+"clause_number": "4",
+"clause_text": "Small carriers operating fewer than five vehicles may apply for conditional exemptions subject to alternate safety audits.",
+"keywords": ["exemption", "small carrier", "safety audit"]
+},
+{
+"clause_id": "PS25035-B002-C5",
+"clause_number": "5",
+"clause_text": "The central authority shall publish annual statistics on compliance, incidents, and enforcement actions.",
+"keywords": ["reporting", "statistics", "enforcement"]
+}
+],
+"tags": ["transport safety", "logistics"],
+"expected_impact": "Reduces fatigue-related accidents and improves enforcement of commercial transport regulations.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B003",
+"title": "National EdTech Standards and Data Protection Bill",
+"ministry": "Ministry of Education",
+"published_date": "2024-02-21",
+"summary": "Sets standards for educational technology platforms, including data protection, interoperability, and minimum pedagogical requirements.",
+"clauses": [
+{
+"clause_id": "PS25035-B003-C1",
+"clause_number": "1",
+"clause_text": "EdTech platforms used by recognised educational institutions must implement baseline data protection measures and secure parental consent for minor users.",
+"keywords": ["data protection", "parental consent", "edtech"]
+},
+{
+"clause_id": "PS25035-B003-C2",
+"clause_number": "1.1",
+"clause_text": "Platforms shall support interoperability with the national student identifier standard to enable portability of academic records.",
+"keywords": ["interoperability", "student identifier", "portability"]
+},
+{
+"clause_id": "PS25035-B003-C3",
+"clause_number": "2",
+"clause_text": "Institutions must validate that third-party content meets pedagogical quality criteria prior to procurement and retain procurement records for audit.",
+"keywords": ["compliance", "procurement", "pedagogy"]
+},
+{
+"clause_id": "PS25035-B003-C4",
+"clause_number": "3",
+"clause_text": "Non-compliance with data protection or quality standards may result in suspension of platform use and administrative fines.",
+"keywords": ["penalty", "suspension", "data quality"]
+},
+{
+"clause_id": "PS25035-B003-C5",
+"clause_number": "4",
+"clause_text": "Small educational service providers shall be eligible for technical assistance and time-bound compliance plans as determined by the ministry.",
+"keywords": ["exemption", "assistance", "compliance plan"]
+}
+],
+"tags": ["education", "data privacy"],
+"expected_impact": "Improves learner data safety and fosters interoperable educational ecosystems while supporting small providers.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B004",
+"title": "Startup Regulatory Ease and Compliance Simplification Bill",
+"ministry": "DPIIT",
+"published_date": "2020-08-17",
+"summary": "Introduces simplified registration, tiered compliance, and targeted exemptions to reduce regulatory burden on early-stage startups.",
+"clauses": [
+{
+"clause_id": "PS25035-B004-C1",
+"clause_number": "1",
+"clause_text": "Eligible startups shall be able to register under a unified digital portal and receive a single regulatory identity recognized by participating ministries.",
+"keywords": ["registration", "digital portal", "regulatory identity"]
+},
+{
+"clause_id": "PS25035-B004-C2",
+"clause_number": "2",
+"clause_text": "Startups with less than three years of operation and below prescribed turnover shall follow simplified reporting on a quarterly basis.",
+"keywords": ["reporting", "quarterly", "threshold"]
+},
+{
+"clause_id": "PS25035-B004-C3",
+"clause_number": "3",
+"clause_text": "Certain compliance requirements such as advanced audits shall be exempt for eligible startups unless material investor threshold is crossed.",
+"keywords": ["exemption", "audit", "investor threshold"]
+},
+{
+"clause_id": "PS25035-B004-C4",
+"clause_number": "4",
+"clause_text": "Breach of simplified compliance obligations will attract corrective notices and proportional fines; repeated breaches may remove startup status.",
+"keywords": ["penalty", "corrective notice", "status removal"]
+},
+{
+"clause_id": "PS25035-B004-C5",
+"clause_number": "5",
+"clause_text": "The DPIIT shall publish an annual compliance impact assessment and maintain a helpdesk for regulatory clarification.",
+"keywords": ["reporting", "impact assessment", "helpdesk"]
+}
+],
+"tags": ["startups", "regulatory reform"],
+"expected_impact": "Lowers entry barriers and compliance costs for startups while preserving investor protections.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B005",
+"title": "Financial Sector Cyber Resilience and Reporting Bill",
+"ministry": "Ministry of Finance",
+"published_date": "2022-05-09",
+"summary": "Requires financial firms to adopt minimum cyber resilience standards and report significant cyber incidents to a central authority.",
+"clauses": [
+{
+"clause_id": "PS25035-B005-C1",
+"clause_number": "1",
+"clause_text": "Regulated financial institutions must implement prescribed cyber resilience controls and submit periodic assurance statements to the regulator.",
+"keywords": ["cyber resilience", "assurance", "financial institutions"]
+},
+{
+"clause_id": "PS25035-B005-C2",
+"clause_number": "2",
+"clause_text": "Any cyber incident meeting defined materiality thresholds shall be reported to the central cyber authority within specified timelines.",
+"keywords": ["reporting", "incident", "materiality"]
+},
+{
+"clause_id": "PS25035-B005-C3",
+"clause_number": "3",
+"clause_text": "Failure to maintain required controls may attract monetary penalties and mandate remedial action plans subject to regulator approval.",
+"keywords": ["penalty", "remediation", "regulatory approval"]
+},
+{
+"clause_id": "PS25035-B005-C4",
+"clause_number": "4",
+"clause_text": "Smaller cooperative banks and non-bank financial entities may apply for scaled compliance frameworks proportionate to risk profiles.",
+"keywords": ["exemption", "scaled compliance", "risk-based"]
+}
+],
+"tags": ["finance", "cybersecurity"],
+"expected_impact": "Strengthens systemic resilience and provides regulators timely visibility into sector cyber risks.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B006",
+"title": "Essential Medicines Price Monitoring and Access Bill",
+"ministry": "Ministry of Health",
+"published_date": "2021-03-30",
+"summary": "Creates a framework for monitoring prices of essential medicines and mandates reporting to improve affordability and supply chain transparency.",
+"clauses": [
+{
+"clause_id": "PS25035-B006-C1",
+"clause_number": "1",
+"clause_text": "Manufacturers and distributors of medicines designated as essential shall supply periodic pricing and stock reports to the national medicines portal.",
+"keywords": ["reporting", "pricing", "stock"]
+},
+{
+"clause_id": "PS25035-B006-C2",
+"clause_number": "2",
+"clause_text": "Regulator may impose price caps on specified formulations during declared shortages to prevent unjustified price surges.",
+"keywords": ["regulatory", "price cap", "shortage"]
+},
+{
+"clause_id": "PS25035-B006-C3",
+"clause_number": "3",
+"clause_text": "Non-compliance with reporting obligations shall attract penalties and may lead to temporary suspension of distribution licenses.",
+"keywords": ["penalty", "license suspension", "non-compliance"]
+},
+{
+"clause_id": "PS25035-B006-C4",
+"clause_number": "4",
+"clause_text": "Small domestic manufacturers producing generic essential medicines may be granted tax rebates and expedited approval pathways as specified.",
+"keywords": ["exemption", "tax rebate", "expedited approval"]
+},
+{
+"clause_id": "PS25035-B006-C5",
+"clause_number": "5",
+"clause_text": "An annual public report on medicine availability, price trends, and enforcement actions shall be published by the ministry.",
+"keywords": ["reporting", "public report", "transparency"]
+}
+],
+"tags": ["health policy", "access to medicines"],
+"expected_impact": "Improves access and affordability of essential medicines by increasing supply transparency and targeted interventions.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B007",
+"title": "Green Infrastructure Tax Incentive and Compliance Bill",
+"ministry": "Ministry of Finance",
+"published_date": "2020-12-14",
+"summary": "Offers targeted tax incentives for certified green infrastructure projects and establishes compliance and monitoring obligations for beneficiaries.",
+"clauses": [
+{
+"clause_id": "PS25035-B007-C1",
+"clause_number": "1",
+"clause_text": "Certified green infrastructure projects shall be eligible for accelerated depreciation and tax credits subject to certification criteria.",
+"keywords": ["tax incentive", "green certification", "depreciation"]
+},
+{
+"clause_id": "PS25035-B007-C2",
+"clause_number": "2",
+"clause_text": "Beneficiaries must submit annual compliance statements demonstrating continued operational and environmental performance.",
+"keywords": ["reporting", "compliance statement", "performance"]
+},
+{
+"clause_id": "PS25035-B007-C3",
+"clause_number": "3",
+"clause_text": "Misrepresentation of project credentials shall lead to clawback of incentives with interest and additional penalties.",
+"keywords": ["penalty", "clawback", "misrepresentation"]
+},
+{
+"clause_id": "PS25035-B007-C4",
+"clause_number": "4",
+"clause_text": "Small community-led projects under a defined cost threshold may apply for simplified certification and expedited approval.",
+"keywords": ["exemption", "community projects", "simplified certification"]
+}
+],
+"tags": ["tax policy", "sustainable infrastructure"],
+"expected_impact": "Encourages private investment in sustainable infrastructure while ensuring accountability through monitoring.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B008",
+"title": "Medical Device Post-Market Surveillance and Reporting Bill",
+"ministry": "Ministry of Health",
+"published_date": "2024-10-05",
+"summary": "Mandates post-market surveillance, incident reporting and corrective action obligations for medical device manufacturers and importers.",
+"clauses": [
+{
+"clause_id": "PS25035-B008-C1",
+"clause_number": "1",
+"clause_text": "Manufacturers and importers shall establish post-market surveillance systems and submit periodic safety update reports to the authority.",
+"keywords": ["post-market", "surveillance", "safety report"]
+},
+{
+"clause_id": "PS25035-B008-C2",
+"clause_number": "2",
+"clause_text": "Significant device-related adverse events must be reported within stipulated timeframes and include root-cause analysis and mitigation plans.",
+"keywords": ["reporting", "adverse events", "mitigation"]
+},
+{
+"clause_id": "PS25035-B008-C3",
+"clause_number": "3",
+"clause_text": "Failure to report or to take timely corrective action shall attract penalties and may result in product recalls.",
+"keywords": ["penalty", "corrective action", "recall"]
+},
+{
+"clause_id": "PS25035-B008-C4",
+"clause_number": "4",
+"clause_text": "Low-risk devices produced by micro and small enterprises may follow an abridged surveillance schedule with ministerial approval.",
+"keywords": ["exemption", "low-risk", "small enterprise"]
+},
+{
+"clause_id": "PS25035-B008-C5",
+"clause_number": "5",
+"clause_text": "The authority shall publish anonymized surveillance summaries annually to inform clinicians and procurement bodies.",
+"keywords": ["reporting", "anonymized", "procurement"]
+}
+],
+"tags": ["medical devices", "safety"],
+"expected_impact": "Enhances patient safety through timely detection of device issues and clearer post-market obligations for industry.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B009",
+"title": "Urban Micro-Mobility Regulation and Permit Bill",
+"ministry": "Ministry of Road Transport",
+"published_date": "2025-01-18",
+"summary": "Creates a regulatory framework for shared micro-mobility services, including permits, safety standards, and operator reporting.",
+"clauses": [
+{
+"clause_id": "PS25035-B009-C1",
+"clause_number": "1",
+"clause_text": "Operators of shared micro-mobility services shall obtain municipal permits and comply with vehicle safety and maintenance standards.",
+"keywords": ["permits", "safety standards", "operators"]
+},
+{
+"clause_id": "PS25035-B009-C2",
+"clause_number": "2",
+"clause_text": "Operators must submit monthly usage, incident, and maintenance reports to the municipal transport authority.",
+"keywords": ["reporting", "incidents", "maintenance"]
+},
+{
+"clause_id": "PS25035-B009-C3",
+"clause_number": "3",
+"clause_text": "Serious breaches of safety or repeated incidents may attract fines, suspension of permits, or revocation.",
+"keywords": ["penalty", "suspension", "revocation"]
+},
+{
+"clause_id": "PS25035-B009-C4",
+"clause_number": "4",
+"clause_text": "Community pilot programs in low-density urban wards may be granted temporary exemptions to encourage local innovation.",
+"keywords": ["exemption", "pilot", "community"]
+}
+],
+"tags": ["urban mobility", "regulation"],
+"expected_impact": "Supports safe deployment of micro-mobility while enabling municipal oversight and data-driven policy decisions.",
+"jurisdiction": "India"
+},
+{
+"bill_id": "PS25035-B010",
+"title": "Digital Marketplaces Consumer Protection and Transparency Bill",
+"ministry": "DPIIT",
+"published_date": "2022-09-29",
+"summary": "Enhances consumer protection on digital marketplaces by imposing transparency, dispute resolution, and seller verification requirements.",
+"clauses": [
+{
+"clause_id": "PS25035-B010-C1",
+"clause_number": "1",
+"clause_text": "Digital marketplace operators must display clear seller identity, pricing breakdowns, and product authenticity assurances to consumers.",
+"keywords": ["transparency", "seller identity", "pricing"]
+},
+{
+"clause_id": "PS25035-B010-C2",
+"clause_number": "2",
+"clause_text": "Operators shall implement an accessible dispute resolution mechanism and report aggregated dispute metrics quarterly to the authority.",
+"keywords": ["dispute resolution", "reporting", "metrics"]
+},
+{
+"clause_id": "PS25035-B010-C3",
+"clause_number": "3",
+"clause_text": "Failure to verify high-risk sellers or repeated consumer harms will attract fines and platform-level corrective directives.",
+"keywords": ["penalty", "seller verification", "consumer harm"]
+},
+{
+"clause_id": "PS25035-B010-C4",
+"clause_number": "4",
+"clause_text": "Small marketplaces serving niche communities may be eligible for scaled compliance obligations upon application.",
+"keywords": ["exemption", "scaled compliance", "niche marketplace"]
+},
+{
+"clause_id": "PS25035-B010-C5",
+"clause_number": "5",
+"clause_text": "The DPIIT shall publish an annual transparency index rating digital marketplaces on specified criteria.",
+"keywords": ["reporting", "index", "transparency"]
+}
+],
+"tags": ["digital markets", "consumer protection"],
+"expected_impact": "Improves consumer trust in online commerce and incentivizes marketplaces to strengthen seller vetting.",
+"jurisdiction": "India"
+}
+]

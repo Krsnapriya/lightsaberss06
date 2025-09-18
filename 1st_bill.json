@@ -1,0 +1,44 @@
+[
+{
+"bill_id": "PS25035-B001",
+"title": "Corporate Digital Disclosure and Accountability Bill",
+"ministry": "Ministry of Corporate Affairs",
+"published_date": "2023-07-12",
+"summary": "Establishes mandatory standardized digital disclosure requirements for companies and strengthens accountability mechanisms for corporate filings.",
+"clauses": [
+{
+"clause_id": "PS25035-B001-C1",
+"clause_number": "1",
+"clause_text": "All companies incorporated in India shall submit annual financial statements and material disclosures through the national corporate digital registry in a standardized machine-readable format.",
+"keywords": ["disclosure", "digital registry", "reporting"]
+},
+{
+"clause_id": "PS25035-B001-C2",
+"clause_number": "2",
+"clause_text": "Companies shall maintain records of data provenance and implement access controls to ensure integrity and auditability of submitted information.",
+"keywords": ["data integrity", "access control", "audit"]
+},
+{
+"clause_id": "PS25035-B001-C3",
+"clause_number": "3",
+"clause_text": "Non-compliance with filing standards shall attract administrative penalties proportionate to company turnover and repeated offences may result in officer-level disqualification.",
+"keywords": ["penalty", "compliance", "officer disqualification"]
+},
+{
+"clause_id": "PS25035-B001-C4",
+"clause_number": "4",
+"clause_text": "Companies below a prescribed threshold by turnover or employee count shall be eligible for phased compliance timelines as provided by the registrar.",
+"keywords": ["exemption", "threshold", "phased compliance"]
+},
+{
+"clause_id": "PS25035-B001-C5",
+"clause_number": "5",
+"clause_text": "The registrar shall publish quarterly compliance reports and maintain a public index of firms with unresolved reporting obligations.",
+"keywords": ["reporting", "public index", "transparency"]
+}
+],
+"tags": ["corporate governance", "digitalization"],
+"expected_impact": "Improves transparency of corporate filings and reduces manual reconciliation costs for regulators and stakeholders.",
+"jurisdiction": "India"
+}
+]
