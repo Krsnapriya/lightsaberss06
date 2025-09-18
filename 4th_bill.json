@@ -1,0 +1,42 @@
+{
+"bill_id": "PS25035-B004",
+"title": "Startup Regulatory Ease and Compliance Simplification Bill",
+"ministry": "DPIIT",
+"published_date": "2020-08-17",
+"summary": "Introduces simplified registration, tiered compliance, and targeted exemptions to reduce regulatory burden on early-stage startups.",
+"clauses": [
+{
+"clause_id": "PS25035-B004-C1",
+"clause_number": "1",
+"clause_text": "Eligible startups shall be able to register under a unified digital portal and receive a single regulatory identity recognized by participating ministries.",
+"keywords": ["registration", "digital portal", "regulatory identity"]
+},
+{
+"clause_id": "PS25035-B004-C2",
+"clause_number": "2",
+"clause_text": "Startups with less than three years of operation and below prescribed turnover shall follow simplified reporting on a quarterly basis.",
+"keywords": ["reporting", "quarterly", "threshold"]
+},
+{
+"clause_id": "PS25035-B004-C3",
+"clause_number": "3",
+"clause_text": "Certain compliance requirements such as advanced audits shall be exempt for eligible startups unless material investor threshold is crossed.",
+"keywords": ["exemption", "audit", "investor threshold"]
+},
+{
+"clause_id": "PS25035-B004-C4",
+"clause_number": "4",
+"clause_text": "Breach of simplified compliance obligations will attract corrective notices and proportional fines; repeated breaches may remove startup status.",
+"keywords": ["penalty", "corrective notice", "status removal"]
+},
+{
+"clause_id": "PS25035-B004-C5",
+"clause_number": "5",
+"clause_text": "The DPIIT shall publish an annual compliance impact assessment and maintain a helpdesk for regulatory clarification.",
+"keywords": ["reporting", "impact assessment", "helpdesk"]
+}
+],
+"tags": ["startups", "regulatory reform"],
+"expected_impact": "Lowers entry barriers and compliance costs for startups while preserving investor protections.",
+"jurisdiction": "India"
+}
