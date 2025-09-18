@@ -1,0 +1,902 @@
+[
+  {
+    "comment_id": "B007-COM001",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-15T09:30:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Accelerated depreciation for green projects is a welcome move that will boost investment in sustainable infrastructure.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM002",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-15T11:45:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Annual compliance statements will create additional bureaucratic burden. We suggest biennial reporting instead.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM003",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-15T14:20:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The term 'misrepresentation' needs clearer definition to avoid subjective interpretation and legal disputes.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM004",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-16T08:15:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community-led projects deserve more support. The cost threshold should be increased to include more grassroots initiatives.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM005",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-16T10:30:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "This bill effectively balances economic incentives with environmental accountability, creating a model framework.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM006",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-16T13:45:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax credits should be increased from current proposed levels to make green projects more financially viable.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM007",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-17T09:20:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "We have implementation concerns about the capacity to verify thousands of annual compliance statements.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM008",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-17T11:35:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Clawback provisions with interest could be excessive. Recommend adding proportionality considerations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM009",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-17T14:50:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Yeh bill accha hai par implementation strong honi chahiye. Green projects ko real boost milega.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM010",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-18T08:40:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Simplified certification process should include capacity building support for community projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM011",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-18T10:55:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Certification criteria should be standardized nationally to avoid state-level variations.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM012",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-18T13:10:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Environmental performance metrics need clear definition to ensure consistent reporting.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM013",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-19T09:25:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Additional penalties should have an upper limit to prevent excessive financial burden on companies.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM014",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-19T11:40:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Compliance cost ultimately consumers ko bear karna padega. Taxes badhenge yeh soch kar oppose karta hoon.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM015",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-19T14:05:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Expedited approval process for small projects will require additional staffing resources we currently lack.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM016",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-20T08:30:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax incentives should be available for retrofitting existing infrastructure, not just new projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM017",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-20T10:45:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Annual reporting frequency is appropriate given the need for ongoing environmental performance monitoring.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM018",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-20T13:00:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Strong penalty provisions are necessary to prevent greenwashing and ensure genuine environmental benefits.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM019",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-21T09:15:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green infrastructure development is essential for our future. Fully support this initiative.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM020",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-21T11:30:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Cost threshold for community projects should be specified in the bill rather than left to regulation.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM021",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-15T15:20:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Certification criteria should include lifecycle assessment, not just operational performance.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM022",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-16T15:35:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Compliance statements will require third-party verification, adding significant cost to projects.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM023",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-17T16:10:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Interest rate for clawback should be specified to avoid arbitrary determination.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM024",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-18T15:45:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "This bill doesn't go far enough. Tax incentives should require carbon neutrality commitments.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM025",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-19T16:20:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Simplified certification process needs clear guidelines to ensure consistent application across regions.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM026",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-20T15:55:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax credits should be transferable to make them more accessible to projects with limited tax liability.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM027",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-21T16:30:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Environmental performance reporting should align with international standards like GRI.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM028",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-15T17:05:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Penalties should include mandatory environmental remediation, not just financial penalties.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM029",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-16T17:40:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green infrastructure ka concept accha hai lekin implementation mein corruption na ho iska darr hai.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM030",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-17T18:15:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Community project definition is too vague. Needs clear criteria to prevent misuse.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM031",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-18T18:50:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Accelerated depreciation rates should be specified in the legislation for certainty.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM032",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-19T19:25:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Digital submission platform for compliance statements must be developed before implementation.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM033",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-20T20:00:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Clawback provisions should include a statute of limitations to provide certainty to investors.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM034",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-21T20:35:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Sustainable infrastructure is good but who will monitor these projects? Transparency chahiye.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM035",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-15T21:10:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community projects should prioritize marginalized areas to ensure equitable distribution of benefits.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM036",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-16T21:45:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Certification process should have clear timelines to avoid project delays.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM037",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-17T22:20:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Annual reporting is excessive for long-term infrastructure projects. Suggest 3-year reporting cycle.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM038",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-18T22:55:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Penalty amounts should be graduated based on company size and severity of violation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM039",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-19T23:30:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Inter-ministerial coordination will be required for effective implementation of this scheme.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM040",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-20T09:15:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Expedited approval should include automatic deemed approval if not decided within 60 days.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM041",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-21T10:50:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Tax incentives should require minimum job creation targets to maximize socioeconomic benefits.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM042",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-15T12:25:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Compliance statements should be made public to enable civil society monitoring.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM043",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-16T14:00:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Appeal process for penalty determinations needs to be clearly established.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM044",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-17T15:35:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green projects ke liye tax benefits acchi baat hai. Pollution kam karna zaroori hai.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM045",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-18T17:10:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Small project threshold should be indexed to inflation to maintain relevance over time.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM046",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-19T18:45:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax credits should be refundable to benefit startups and projects with initial losses.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM047",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-20T20:20:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Environmental performance indicators should be science-based and regularly updated.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM048",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-21T21:55:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Penalties should include mandatory community service for environmental restoration.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM049",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-15T08:40:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Compliance burden badhega aur final cost public ko pay karna padega. Yeh bill oppose karta hoon.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM050",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-16T10:15:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Simplified certification should include pre-approved designs for common community projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM051",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-17T11:50:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Certification criteria should include provisions for technology neutrality to encourage innovation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM052",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-18T13:25:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Reporting templates need to be standardized to reduce compliance complexity.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM053",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-19T15:00:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Clawback provisions should consider good faith efforts and partial compliance.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM054",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-20T16:35:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "This bill favors large corporations over community initiatives. Needs better balance.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM055",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-21T18:10:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Community project definition should include cooperatives and farmer producer organizations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM056",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-15T19:45:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Tax incentives should be performance-based with increasing benefits for exceeding targets.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM057",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-16T21:20:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Compliance statement requirements should be phased in over 2 years for existing projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM058",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-17T22:55:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Enforcement capacity needs to be built before implementing penalty provisions.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM059",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-18T08:30:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green infrastructure se long-term mein savings hongi. Support karta hoon yeh bill.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM060",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-19T10:05:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community projects should receive technical assistance grants, not just simplified approval.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM061",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-20T11:40:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Certification should include recognition of international green building standards.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM062",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-21T13:15:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Reporting requirements should allow for digital monitoring and automated data submission.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM063",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-15T14:50:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Penalty determination process should include right to hearing and written justification.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM064",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-16T16:25:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Inter-departmental committee should be established to oversee implementation.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM065",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-17T18:00:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Cost threshold for community projects should be reviewed annually and adjusted for inflation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM066",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-18T19:35:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Tax incentives should require minimum energy efficiency standards beyond certification.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM067",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-19T21:10:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Environmental performance data should be independently verified, not self-reported.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM068",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-20T22:45:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Penalty amounts should be specified in rules rather than left to administrative discretion.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM069",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-21T09:20:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Monitoring mechanisms strong honi chahiye. Taxpayers ka paisa waste nahi hona chahiye.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM070",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-15T10:55:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Expedited approval process needs clear service level agreements for processing times.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM071",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-16T12:30:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax credit percentage should be increased from proposed levels to drive more investment.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM072",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-17T14:05:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Reporting should include community impact assessment, not just environmental metrics.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM073",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-18T15:40:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Penalties should fund environmental restoration projects, not go to general treasury.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM074",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-19T17:15:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green projects ke liye incentives dekar government ne accha step liya hai. Support karta hoon.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM075",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-20T18:50:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Community project definition should exclude commercial entities masquerading as community initiatives.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM076",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-21T20:25:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Certification should have sunset provisions to encourage technological advancement.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM077",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-15T21:00:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Digital infrastructure for compliance reporting will require significant investment.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM078",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-16T22:35:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Clawback provisions should include statute of limitations of 5 years from certification.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM079",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-17T09:10:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "This bill lacks ambition. Should require net-zero emissions for certified projects.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM080",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-18T10:45:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Small project expedited approval should include online tracking system for transparency.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM081",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-19T12:20:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Tax incentive eligibility should include grace period for projects facing regulatory delays.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM082",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-20T13:55:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Environmental monitoring should incorporate real-time sensor data for continuous assessment.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM083",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-21T15:30:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Penalty revenue should establish green fund for supporting marginalized community projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM084",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-15T17:05:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Implementation ke liye proper training aur awareness programs hone chahiye. Tab jake success milegi.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM085",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-16T18:40:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Community project verification process needs field inspection protocols to prevent fraud.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM086",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-17T20:15:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Certification validity period should be extended to 10 years for long-term infrastructure projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM087",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-18T21:50:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Compliance reporting should integrate with existing environmental clearance databases.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM088",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-19T23:25:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Appeal mechanism for penalties should include independent arbitration option.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM089",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-20T08:00:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Bill needs stronger provisions for protecting biodiversity in green infrastructure projects.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM090",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-21T09:35:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Simplified certification should accept existing third-party environmental certifications.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM091",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-15T11:10:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Tax credit processing system needs automation to handle expected volume of applications.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM092",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-16T12:45:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Environmental performance benchmarks should be industry-specific, not one-size-fits-all.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM093",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-17T14:20:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Penalty framework should consider economic impact on local communities dependent on projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM094",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-18T15:55:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green technology promotion acchi baat hai lekin rural areas mein awareness kam hai. Education zaroori hai.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM095",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-19T17:30:00Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community project definition should mandate participation of women self-help groups.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM096",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-20T19:05:00Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax incentives should include accelerated benefits for projects in economically backward regions.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM097",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-21T20:40:00Z",
+    "stakeholder_type": "academic",
+    "full_text": "Annual compliance burden can be reduced through risk-based reporting for established performers.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM098",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-15T22:15:00Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Clawback provisions should distinguish between willful non-compliance and technical failures.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM099",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-16T08:50:00Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Implementation timeline should be staggered across states to manage administrative capacity.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM100",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-17T10:25:00Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Community projects mein transparency aur accountability ensure karna bahut important hai corruption prevent karne ke liye.",
+    "stance": "implementation_concern"
+  }
+]
