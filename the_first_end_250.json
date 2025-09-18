@@ -1,0 +1,1354 @@
+[
+  {
+    "comment_id": "B006-COM001",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C3",
+    "timestamp": "2021-04-02T11:30:45Z",
+    "stakeholder_type": "industry",
+    "full_text": "The penalty provisions are too harsh for minor reporting delays. We propose replacing license suspension with graduated fines for first-time offenses.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM002",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-03T14:22:18Z",
+    "stakeholder_type": "citizen",
+    "full_text": "As a regular medicine buyer, I fully support this bill. Price transparency bahut zaroori hai for essential medicines.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B006-COM003",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C4",
+    "timestamp": "2021-04-04T09:45:33Z",
+    "stakeholder_type": "industry",
+    "full_text": "The tax rebate threshold should be clearly defined. Small manufacturers need concrete numbers to plan investments.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B006-COM004",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C1",
+    "timestamp": "2021-04-05T16:20:12Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Monthly reporting should be mandatory instead of periodic. Stockouts are a critical issue that needs real-time monitoring.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM005",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-01T10:15:27Z",
+    "stakeholder_type": "academic",
+    "full_text": "This bill fails to address the root causes of medicine shortages. Price controls alone won't solve supply chain issues.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B006-COM006",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C2",
+    "timestamp": "2021-04-02T13:40:55Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The criteria for 'declared shortages' needs clearer definition to prevent arbitrary price cap implementation.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B006-COM007",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-04T15:30:44Z",
+    "stakeholder_type": "industry",
+    "full_text": "The compliance burden will increase medicine costs for consumers. Implementation should be phased carefully.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B006-COM008",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C5",
+    "timestamp": "2021-04-05T11:25:19Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Annual reporting is insufficient. Monthly public reports would create better accountability and transparency.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM009",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C1",
+    "timestamp": "2021-04-03T09:18:42Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The term 'periodic' is too vague. Specify exact reporting frequencies for different types of medicines.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B006-COM010",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-06T14:22:37Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Medicine prices are too high for common people. Yeh bill aam aadmi ke liye accha step hai.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM011",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-15T10:35:28Z",
+    "stakeholder_type": "industry",
+    "full_text": "The certification criteria should be aligned with international green building standards to avoid duplication.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM012",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-16T14:20:15Z",
+    "stakeholder_type": "academic",
+    "full_text": "Green infrastructure incentives are crucial for meeting climate commitments. This is a welcome initiative.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM013",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-17T11:45:39Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The clawback provisions need clearer due process requirements. Projects shouldn't face penalties without proper hearings.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM014",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-18T09:30:52Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community projects deserve more support. The cost threshold for simplified certification should be increased.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM015",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-19T16:15:44Z",
+    "stakeholder_type": "industry",
+    "full_text": "The compliance costs may outweigh tax benefits for smaller projects. Compliance requirements should be proportionate.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM016",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-20T13:25:18Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Annual compliance statements should include third-party verification to ensure data accuracy.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM017",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-21T10:40:22Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green infrastructure is good but tax incentives should not become another loophole for big companies.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM018",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-22T14:55:33Z",
+    "stakeholder_type": "academic",
+    "full_text": "Accelerated depreciation rates should be specified in the bill rather than left to regulations.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM019",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-23T11:30:47Z",
+    "stakeholder_type": "industry",
+    "full_text": "The compliance framework is too burdensome. Small projects will struggle with annual reporting requirements.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM020",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2020-12-24T09:15:29Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community-led projects need more than simplified certification. They need technical assistance and funding support.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM021",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-07T10:25:38Z",
+    "stakeholder_type": "industry",
+    "full_text": "Periodic safety update reports should be annual, not quarterly. Quarterly reporting is excessive for low-risk devices.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM022",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-08T14:40:12Z",
+    "stakeholder_type": "citizen",
+    "full_text": "As a patient, I strongly support better medical device monitoring. Safety should be the top priority.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM023",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-09T11:55:27Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The definition of 'significant adverse events' is too broad. Clear medical criteria are needed to avoid over-reporting.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM024",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-10T09:30:44Z",
+    "stakeholder_type": "industry",
+    "full_text": "Penalties for reporting delays should consider genuine technical challenges, not just timelines.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM025",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-11T16:20:19Z",
+    "stakeholder_type": "academic",
+    "full_text": "Post-market surveillance is critical for patient safety. This bill addresses a major gap in our healthcare system.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM026",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-12T13:45:33Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The abridged surveillance schedule should specify maximum duration and renewal conditions for small enterprises.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM027",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-13T10:10:48Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Anonymized reports should include device types and failure modes to be truly useful for clinicians.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM028",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-14T14:35:22Z",
+    "stakeholder_type": "industry",
+    "full_text": "The compliance costs will make medical devices more expensive. Small companies may exit the market entirely.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM029",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-15T11:50:37Z",
+    "stakeholder_type": "academic",
+    "full_text": "Root-cause analysis requirements should specify minimum qualifications for investigators conducting the analysis.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM030",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-16T09:25:51Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Medical device safety bahut important hai. Manufacturers ko accountability lena chahiye for their products.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B009-COM031",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C1",
+    "timestamp": "2025-01-20T10:45:26Z",
+    "stakeholder_type": "industry",
+    "full_text": "Municipal permits should be standardized across cities. Currently each municipality has different requirements.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM032",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-01-21T14:30:19Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Shared scooters and bikes are creating sidewalk clutter. Strict regulations are needed for public safety.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B009-COM033",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C2",
+    "timestamp": "2025-01-22T11:15:43Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Monthly reports should include data on trip patterns to help urban planning and infrastructure development.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM034",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C3",
+    "timestamp": "2025-01-23T09:40:57Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The terms 'serious breaches' and 'repeated incidents' need clear definitions to prevent arbitrary enforcement.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B009-COM035",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-01-24T16:25:32Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Micro-mobility reduces carbon emissions and traffic congestion. Regulations should encourage, not stifle, innovation.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B009-COM036",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C4",
+    "timestamp": "2025-01-25T13:50:46Z",
+    "stakeholder_type": "academic",
+    "full_text": "Temporary exemptions should have maximum 2-year duration with mandatory impact assessment for extension.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM037",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-01-26T10:35:59Z",
+    "stakeholder_type": "industry",
+    "full_text": "The compliance burden will make micro-mobility services unaffordable. Operating costs will increase significantly.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B009-COM038",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C1",
+    "timestamp": "2025-01-27T14:20:13Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Vehicle safety standards should include minimum battery safety requirements and theft prevention measures.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM039",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C2",
+    "timestamp": "2025-01-28T11:45:38Z",
+    "stakeholder_type": "industry",
+    "full_text": "Monthly reporting is too frequent. Quarterly reports would provide sufficient data for regulatory purposes.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM040",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-01-29T09:10:52Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Micro-mobility services acchi hai but safety and parking issues ko address karna chahiye.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B010-COM041",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C1",
+    "timestamp": "2022-10-02T10:55:27Z",
+    "stakeholder_type": "industry",
+    "full_text": "Pricing breakdown requirements will reveal competitive information. This could harm marketplace innovation.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B010-COM042",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-03T14:40:11Z",
+    "stakeholder_type": "citizen",
+    "full_text": "As an online shopper, I support better seller verification. Too many fake products on marketplaces today.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B010-COM043",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C2",
+    "timestamp": "2022-10-04T11:25:36Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Dispute resolution should have strict timelines - maximum 15 days for resolution instead of current vague timelines.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM044",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C3",
+    "timestamp": "2022-10-05T09:50:49Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The definition of 'high-risk sellers' needs clarification. Clear criteria will prevent arbitrary enforcement.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B010-COM045",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-06T16:35:24Z",
+    "stakeholder_type": "academic",
+    "full_text": "Consumer protection in digital marketplaces is long overdue. This bill addresses critical gaps in current regulations.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B010-COM046",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C4",
+    "timestamp": "2022-10-07T13:20:38Z",
+    "stakeholder_type": "industry",
+    "full_text": "Scaled compliance should be automatically available to marketplaces below certain transaction volumes, not upon application.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM047",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C5",
+    "timestamp": "2022-10-08T10:45:52Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The transparency index criteria should be developed through public consultation before implementation.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B010-COM048",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-09T14:30:16Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Online shopping mein transparency bahut kam hai. Yeh bill consumer rights ko strengthen karega.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B010-COM049",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C2",
+    "timestamp": "2022-10-10T11:15:41Z",
+    "stakeholder_type": "industry",
+    "full_text": "Quarterly dispute metric reporting is excessive. Semi-annual reporting would reduce compliance burden significantly.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM050",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-11T09:40:55Z",
+    "stakeholder_type": "academic",
+    "full_text": "The bill doesn't address cross-border e-commerce effectively. International sellers should have same obligations.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B006-COM051",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C1",
+    "timestamp": "2021-04-07T11:20:34Z",
+    "stakeholder_type": "industry",
+    "full_text": "The national medicines portal should have API integration capabilities to automate reporting instead of manual submissions.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM052",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-08T14:45:28Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Essential medicines should include more chronic disease medications. The current list is too limited.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM053",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C2",
+    "timestamp": "2021-04-09T12:10:42Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Price cap authority should require judicial review to prevent arbitrary exercise of regulatory power.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM054",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-10T09:35:56Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Medicine prices are killing middle class families. Government should control prices more strictly.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B006-COM055",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C4",
+    "timestamp": "2021-04-11T16:20:31Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax rebates should be available immediately upon compliance, not delayed through bureaucratic processes.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM056",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-25T10:50:45Z",
+    "stakeholder_type": "academic",
+    "full_text": "Green certification should require third-party verification to prevent greenwashing and ensure credibility.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM057",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-26T14:35:39Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Tax incentives for green projects are good but monitoring should be strict to prevent misuse.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM058",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2020-12-27T12:00:53Z",
+    "stakeholder_type": "industry",
+    "full_text": "Clawback provisions should have a statute of limitations - maximum 3 years from incentive receipt.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM059",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-28T09:25:17Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Green infrastructure benefits everyone. The bill should include public consultation requirements for certified projects.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM060",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2020-12-29T16:10:42Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Environmental performance metrics should be standardized across projects to enable meaningful comparison.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM061",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-17T11:30:27Z",
+    "stakeholder_type": "industry",
+    "full_text": "Post-market surveillance systems should be risk-based. Low-risk devices don't need extensive monitoring.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM062",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-18T14:55:21Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Medical device failures can be life-threatening. Strong surveillance is necessary for patient safety.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM063",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-19T12:20:35Z",
+    "stakeholder_type": "academic",
+    "full_text": "Reporting timelines should differentiate between emergent serious events and non-urgent incidents.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM064",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-20T09:45:49Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Product recall authority should require court approval except in immediate danger situations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM065",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-21T16:30:24Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Patient safety must come before corporate profits. Strong surveillance and penalties are essential.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B009-COM066",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C1",
+    "timestamp": "2025-01-30T10:40:38Z",
+    "stakeholder_type": "industry",
+    "full_text": "Vehicle safety standards should be developed with industry consultation, not imposed unilaterally.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM067",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-01-31T14:25:32Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Micro-mobility services are convenient but need better regulation. Safety helmets should be mandatory.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM068",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C2",
+    "timestamp": "2025-02-01T11:50:46Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Incident reports should include near-miss data to help preventive safety measures, not just actual accidents.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM069",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C3",
+    "timestamp": "2025-02-02T09:15:59Z",
+    "stakeholder_type": "academic",
+    "full_text": "Permit suspension should be progressive - warning, fine, then suspension, not immediate suspension.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM070",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-02-03T16:00:34Z",
+    "stakeholder_type": "industry",
+    "full_text": "The regulatory burden will make micro-mobility services unsustainable. Operating costs will increase by 30-40%.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B010-COM071",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C1",
+    "timestamp": "2022-10-12T11:10:48Z",
+    "stakeholder_type": "industry",
+    "full_text": "Seller identity requirements may violate privacy laws. Individual sellers should have privacy protections.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B010-COM072",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-13T14:45:42Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Online marketplaces mein fake products ki problem hai. Strong verification chahiye.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B010-COM073",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C2",
+    "timestamp": "2022-10-14T12:10:56Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Dispute resolution should be free for consumers. Marketplace should bear the costs, not consumers.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM074",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C3",
+    "timestamp": "2022-10-15T09:35:19Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Corrective directives should be appealable to an independent tribunal, not just the regulating authority.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM075",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-16T16:20:44Z",
+    "stakeholder_type": "academic",
+    "full_text": "The bill doesn't address algorithmic transparency. Marketplaces should disclose how they rank products.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B006-COM076",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C5",
+    "timestamp": "2021-04-12T13:45:58Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The public report should include comparative international medicine prices to benchmark affordability.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM077",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-13T11:10:12Z",
+    "stakeholder_type": "industry",
+    "full_text": "The compliance costs will be passed to consumers, making medicines more expensive overall.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B006-COM078",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C2",
+    "timestamp": "2021-04-14T14:35:26Z",
+    "stakeholder_type": "academic",
+    "full_text": "Price caps during shortages may discourage production. Incentives for increased production might work better.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B006-COM079",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C4",
+    "timestamp": "2021-04-15T12:00:40Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Tax rebates should be conditional on medicines being sold at controlled prices, not just production.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM080",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-16T09:25:54Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Government should ensure essential medicines are available at affordable prices for all citizens.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM081",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2020-12-30T10:45:08Z",
+    "stakeholder_type": "industry",
+    "full_text": "Tax credits should be refundable for projects that don't have tax liability, to support innovation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM082",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2020-12-31T14:30:02Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green infrastructure is good but tax money should not subsidize private profits without public benefit.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM083",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2021-01-01T11:55:16Z",
+    "stakeholder_type": "academic",
+    "full_text": "Environmental performance should be measured against baseline data, not absolute standards alone.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM084",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2021-01-02T09:20:30Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "Clawback interest rates should be specified in the bill, not left to regulatory discretion.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM085",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2021-01-03T16:05:44Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community projects should receive priority in green certification to support local sustainability efforts.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM086",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-10-22T13:40:19Z",
+    "stakeholder_type": "industry",
+    "full_text": "Low-risk device definition should include specific device categories, not leave to ministerial approval.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM087",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-23T11:15:33Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Medical device safety is non-negotiable. Companies must be held accountable for their products.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM088",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-10-24T14:40:47Z",
+    "stakeholder_type": "academic",
+    "full_text": "Anonymized reports should include demographic data to identify disproportionate impacts on vulnerable groups.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM089",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-25T12:05:01Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Root-cause analysis reports should be reviewed by independent medical experts, not just regulatory staff.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM090",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-26T09:30:15Z",
+    "stakeholder_type": "industry",
+    "full_text": "The surveillance requirements will increase device costs by 15-20%, making healthcare more expensive.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B009-COM091",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C4",
+    "timestamp": "2025-02-04T11:20:29Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Community pilot programs should include mandatory safety training and insurance requirements.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM092",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-02-05T14:55:23Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Micro-mobility services should have proper parking zones. Random parking creates problems for pedestrians.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B009-COM093",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C1",
+    "timestamp": "2025-02-06T12:20:37Z",
+    "stakeholder_type": "industry",
+    "full_text": "Municipal permits should be valid for at least 2 years to provide operational stability.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM094",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C2",
+    "timestamp": "2025-02-07T09:45:51Z",
+    "stakeholder_type": "academic",
+    "full_text": "Usage reports should include data on replacement rates and sustainability metrics.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM095",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-02-08T16:30:26Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The bill should include data sharing requirements with urban planning authorities for infrastructure development.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM096",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C4",
+    "timestamp": "2022-10-17T11:55:40Z",
+    "stakeholder_type": "industry",
+    "full_text": "Niche marketplace definition should be based on transaction volume, not subjective community assessment.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B010-COM097",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-18T14:40:34Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Online shopping mein consumer protection bahut weak hai. Is bill se improvement hoga.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B010-COM098",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C5",
+    "timestamp": "2022-10-19T12:05:48Z",
+    "stakeholder_type": "ngo",
+    "full_text": "The transparency index should be weighted toward consumer protection metrics, not just technical compliance.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM099",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C1",
+    "timestamp": "2022-10-20T09:30:12Z",
+    "stakeholder_type": "academic",
+    "full_text": "Product authenticity assurances should require third-party verification, not self-declaration by sellers.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM100",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-21T16:15:37Z",
+    "stakeholder_type": "industry",
+    "full_text": "The compliance costs will be passed to sellers and consumers, making e-commerce more expensive for everyone.",
+    "stance": "oppose"
+  }
+,
+
+  {
+    "comment_id": "B006-COM101",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C1",
+    "timestamp": "2021-04-17T10:12:22Z",
+    "stakeholder_type": "industry",
+    "full_text": "The requirement for 'periodic' pricing reports is too vague. We need clear guidelines on frequency—monthly or quarterly?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B006-COM102",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-18T13:45:18Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Essential medicines ki availability poori nahi hoti. Government should focus on supply chain first, pricing second.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B006-COM103",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C2",
+    "timestamp": "2021-04-19T11:20:33Z",
+    "stakeholder_type": "academic",
+    "full_text": "Price caps during shortages could disincentivize production. Recommend incentives for increased manufacturing instead.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM104",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C3",
+    "timestamp": "2021-04-20T09:05:47Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "License suspension is too severe for minor reporting lapses. Propose a graduated penalty system based on violation severity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM105",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-21T15:40:12Z",
+    "stakeholder_type": "ngo",
+    "full_text": "This bill is a critical step towards medicine affordability. Strongly support its implementation.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B007-COM106",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2021-01-04T10:30:55Z",
+    "stakeholder_type": "industry",
+    "full_text": "Accelerated depreciation rates should be explicitly stated in the bill, not left to subsequent regulations.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM107",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2021-01-05T14:15:49Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Green certification must be harmonized with existing state-level policies to avoid duplication and confusion.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM108",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2021-01-06T11:50:04Z",
+    "stakeholder_type": "academic",
+    "full_text": "Annual compliance statements should require independent third-party audits to ensure credibility and prevent greenwashing.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM109",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C3",
+    "timestamp": "2021-01-07T09:35:18Z",
+    "stakeholder_type": "industry",
+    "full_text": "Clawback provisions are too punitive. They should only apply to cases of intentional fraud, not technical errors.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM110",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2021-01-08T16:10:43Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Tax incentives for green projects are a good use of public funds. We need more sustainable infrastructure.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM111",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C1",
+    "timestamp": "2024-10-27T11:55:27Z",
+    "stakeholder_type": "industry",
+    "full_text": "Periodic safety update reports should be risk-based. Low-risk devices do not require the same frequency as high-risk implants.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM112",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-28T14:40:21Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Medical devices pe strict monitoring honi chahiye. Patient safety sabse important hai.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B008-COM113",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-10-29T12:15:36Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The stipulated timeframe for reporting adverse events is too short. Propose extending it from 15 to 30 days for complex cases.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM114",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C3",
+    "timestamp": "2024-10-30T09:50:50Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Penalties for failure to report must be significant enough to act as a real deterrent. Current levels are too low.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM115",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-10-31T16:25:15Z",
+    "stakeholder_type": "academic",
+    "full_text": "While surveillance is important, the bill overlooks the need for pre-market clinical trials for certain device classes.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B009-COM116",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C1",
+    "timestamp": "2025-02-09T11:05:38Z",
+    "stakeholder_type": "industry",
+    "full_text": "Municipal permits are processed too slowly. Recommend a mandated 60-day maximum approval timeline.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM117",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-02-10T14:40:32Z",
+    "stakeholder_type": "citizen",
+    "full_text": "E-scooters are fun but dangerous on sidewalks. Operators should be required to provide dedicated lanes.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B009-COM118",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C2",
+    "timestamp": "2025-02-11T12:15:47Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Monthly usage reports should be standardized across all municipalities to enable national-level analysis.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM119",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C3",
+    "timestamp": "2025-02-12T09:50:01Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The terms 'serious breaches' and 'repeated incidents' are legally ambiguous and need precise definitions.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B009-COM120",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-02-13T16:25:26Z",
+    "stakeholder_type": "academic",
+    "full_text": "This regulatory framework is essential for integrating micro-mobility safely into our urban transport ecosystem.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B010-COM121",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C1",
+    "timestamp": "2022-10-22T11:10:49Z",
+    "stakeholder_type": "industry",
+    "full_text": "Displaying seller identity publicly could lead to harassment. Privacy safeguards must be included.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B010-COM122",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-23T14:45:43Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Online marketplaces pe fake reviews ka bhi issue hai. Isko bill mein include karna chahiye.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM123",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C2",
+    "timestamp": "2022-10-24T12:20:58Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Dispute resolution mechanisms should be free for consumers and mandated to resolve cases within 14 days.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM124",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C3",
+    "timestamp": "2022-10-25T09:55:12Z",
+    "stakeholder_type": "academic",
+    "full_text": "The definition of 'high-risk sellers' is too narrow. It should include sellers of any electrical goods or supplements.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM125",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-26T16:30:37Z",
+    "stakeholder_type": "government_body",
+    "full_text": "The annual transparency index is a good concept but the methodology for calculation must be transparent itself.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B006-COM126",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C4",
+    "timestamp": "2021-04-22T13:20:11Z",
+    "stakeholder_type": "industry",
+    "full_text": "Expedited approval pathways for small manufacturers should not compromise on quality and safety standards.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B006-COM127",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-23T10:55:25Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Generic medicine manufacturers ko support karna chahiye. They provide affordable alternatives.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B006-COM128",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C5",
+    "timestamp": "2021-04-24T14:30:39Z",
+    "stakeholder_type": "academic",
+    "full_text": "The annual public report should analyze the impact of price caps on availability, not just list enforcement actions.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B006-COM129",
+    "bill_id": "PS25035-B006",
+    "clause_referred": "PS25035-B006-C1",
+    "timestamp": "2021-04-25T12:05:53Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The term 'material disclosures' is undefined. This creates legal uncertainty for companies trying to comply.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B006-COM130",
+    "bill_id": "PS25035-B006",
+    "clause_referred": null,
+    "timestamp": "2021-04-26T09:40:17Z",
+    "stakeholder_type": "ngo",
+    "full_text": "This bill empowers regulators but does little to empower patients. Include a patient grievance redressal mechanism.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B007-COM131",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C4",
+    "timestamp": "2021-01-09T11:15:32Z",
+    "stakeholder_type": "industry",
+    "full_text": "The cost threshold for 'community projects' is set too low. It should be increased to include more medium-sized initiatives.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM132",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2021-01-10T14:50:26Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Green projects are often delayed by bureaucracy. Simplified certification should come with guaranteed fast-track approval.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B007-COM133",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C1",
+    "timestamp": "2021-01-11T12:25:41Z",
+    "stakeholder_type": "academic",
+    "full_text": "Tax credits should be higher for projects that exceed certification criteria, to encourage beyond-compliance performance.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B007-COM134",
+    "bill_id": "PS25035-B007",
+    "clause_referred": "PS25035-B007-C2",
+    "timestamp": "2021-01-12T10:00:55Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Environmental performance metrics must be measurable, verifiable, and aligned with national climate goals.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B007-COM135",
+    "bill_id": "PS25035-B007",
+    "clause_referred": null,
+    "timestamp": "2021-01-13T16:35:20Z",
+    "stakeholder_type": "ngo",
+    "full_text": "This bill prioritizes corporate projects. A portion of tax incentives should be reserved for community-led initiatives.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B008-COM136",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C4",
+    "timestamp": "2024-11-01T13:10:44Z",
+    "stakeholder_type": "industry",
+    "full_text": "The abridged surveillance schedule for small enterprises should be clearly defined in the bill, not left to ministerial approval.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B008-COM137",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-11-02T10:45:58Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Medical devices are too expensive. Strong surveillance should not become an excuse for companies to raise prices further.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM138",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C5",
+    "timestamp": "2024-11-03T14:20:12Z",
+    "stakeholder_type": "academic",
+    "full_text": "Anonymized summaries are useful but should be published quarterly, not annually, for timely clinician awareness.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B008-COM139",
+    "bill_id": "PS25035-B008",
+    "clause_referred": "PS25035-B008-C2",
+    "timestamp": "2024-11-04T11:55:27Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The requirement for root-cause analysis and mitigation plans within short timeframes is impractical for complex incidents.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "B008-COM140",
+    "bill_id": "PS25035-B008",
+    "clause_referred": null,
+    "timestamp": "2024-11-05T09:30:41Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Patient safety must be non-negotiable. Fully support the stringent reporting and penalty provisions in this bill.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "B009-COM141",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C4",
+    "timestamp": "2025-02-14T13:05:55Z",
+    "stakeholder_type": "industry",
+    "full_text": "Temporary exemptions for pilot programs should be granted for a minimum of 18 months to properly assess viability.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM142",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-02-15T10:40:09Z",
+    "stakeholder_type": "citizen",
+    "full_text": "E-scooter companies should be required to have insurance for riders and third parties. Safety first.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM143",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C1",
+    "timestamp": "2025-02-16T14:15:23Z",
+    "stakeholder_type": "government_body",
+    "full_text": "Vehicle safety standards must include mandatory geofencing technology to prevent riding on sidewalks.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B009-COM144",
+    "bill_id": "PS25035-B009",
+    "clause_referred": "PS25035-B009-C2",
+    "timestamp": "2025-02-17T11:50:38Z",
+    "stakeholder_type": "academic",
+    "full_text": "Incident reports should categorize near-misses separately from actual accidents to better understand risk factors.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B009-COM145",
+    "bill_id": "PS25035-B009",
+    "clause_referred": null,
+    "timestamp": "2025-02-18T09:25:52Z",
+    "stakeholder_type": "ngo",
+    "full_text": "Micro-mobility reduces congestion and pollution. Regulations should encourage its growth, not stifle it with permits.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "B010-COM146",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C4",
+    "timestamp": "2022-10-27T12:00:07Z",
+    "stakeholder_type": "industry",
+    "full_text": "The process for applying for 'scaled compliance obligations' is not defined. This creates uncertainty for small marketplaces.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B010-COM147",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-28T14:35:01Z",
+    "stakeholder_type": "citizen",
+    "full_text": "Online return policies are often unfair. The bill should mandate a minimum 15-day return window for all products.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM148",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C5",
+    "timestamp": "2022-10-29T12:10:16Z",
+    "stakeholder_type": "academic",
+    "full_text": "The transparency index should be calculated by an independent body, not the DPIIT, to avoid perceived conflicts of interest.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "B010-COM149",
+    "bill_id": "PS25035-B010",
+    "clause_referred": "PS25035-B010-C1",
+    "timestamp": "2022-10-30T09:45:30Z",
+    "stakeholder_type": "law_firm",
+    "full_text": "The term 'product authenticity assurances' is legally untested. Need clear guidelines on what constitutes sufficient assurance.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "B010-COM150",
+    "bill_id": "PS25035-B010",
+    "clause_referred": null,
+    "timestamp": "2022-10-31T16:20:55Z",
+    "stakeholder_type": "government_body",
+    "full_text": "This bill significantly enhances consumer trust, which is the foundation of a thriving digital economy. Strongly support.",
+    "stance": "support"
+  }
+]
