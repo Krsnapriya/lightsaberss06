@@ -1,0 +1,902 @@
+[
+  {
+    "comment_id": "PS25035-B001-COM001",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-18T05:02:00",
+    "stakeholder_type": "ngo",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM002",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-13T22:15:00",
+    "stakeholder_type": "academic",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM003",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-17T18:54:00",
+    "stakeholder_type": "government_body",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM004",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-13T02:51:00",
+    "stakeholder_type": "academic",
+    "full_text": "This provision will significantly improve transparency in corporate reporting.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM005",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-17T17:47:00",
+    "stakeholder_type": "industry",
+    "full_text": "Registrar की powers और responsibilities को clearly define करना होगा।",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "PS25035-B001-COM006",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-17T02:13:00",
+    "stakeholder_type": "industry",
+    "full_text": "For clause 3: The turnover threshold should be increased to ₹50 crore from the current limit.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM007",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-17T03:48:00",
+    "stakeholder_type": "government_body",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM008",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-13T08:03:00",
+    "stakeholder_type": "academic",
+    "full_text": "The technical specifications for machine-readable format need clarification.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM009",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-18T10:19:00",
+    "stakeholder_type": "ngo",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM010",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-13T06:45:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "The turnover threshold should be increased to ₹50 crore from the current limit.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM011",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-18T22:51:00",
+    "stakeholder_type": "academic",
+    "full_text": "Replace 'administrative penalties' with 'warning notices' for initial non-compliance.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM012",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-15T22:43:00",
+    "stakeholder_type": "citizen",
+    "full_text": "Implementation के लिए proper training और support system होना जरूरी है।",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM013",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-18T06:44:00",
+    "stakeholder_type": "government_body",
+    "full_text": "बहुत ज्यादा compliance burden hai - small businesses ke liye mushkil hoga.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM014",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-13T18:26:00",
+    "stakeholder_type": "academic",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM015",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-17T23:46:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Implementation के लिए proper training और support system होना जरूरी है।",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM016",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-15T01:24:00",
+    "stakeholder_type": "industry",
+    "full_text": "This bill addresses long-standing issues in corporate accountability. Excellent move.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM017",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-13T00:57:00",
+    "stakeholder_type": "academic",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM018",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-18T19:43:00",
+    "stakeholder_type": "academic",
+    "full_text": "Suggest extending the compliance timeline from 30 days to 60 days for better implementation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM019",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-17T02:23:00",
+    "stakeholder_type": "citizen",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM020",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-18T16:05:00",
+    "stakeholder_type": "academic",
+    "full_text": "Please clarify what constitutes 'material disclosures' under this bill.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "PS25035-B001-COM021",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-14T23:02:00",
+    "stakeholder_type": "citizen",
+    "full_text": "This bill addresses long-standing issues in corporate accountability. Excellent move.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM022",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-18T09:35:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Phased compliance timeline को 6 months से बढ़ाकर 12 months करना चाहिए।",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM023",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-16T23:12:00",
+    "stakeholder_type": "industry",
+    "full_text": "Concerned about data security measures for sensitive corporate information.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM024",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-12T08:44:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "How will the public index be maintained and what information will be accessible?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "PS25035-B001-COM025",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-12T14:18:00",
+    "stakeholder_type": "citizen",
+    "full_text": "This provision will significantly improve transparency in corporate reporting.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM026",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-18T06:06:00",
+    "stakeholder_type": "ngo",
+    "full_text": "For clause 3: Phased compliance timeline को 6 months से बढ़ाकर 12 months करना चाहिए।",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM027",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-17T16:19:00",
+    "stakeholder_type": "academic",
+    "full_text": "Implementation के लिए proper training और support system होना जरूरी है।",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM028",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-16T08:43:00",
+    "stakeholder_type": "ngo",
+    "full_text": "बहुत ज्यादा compliance burden hai - small businesses ke liye mushkil hoga.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM029",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-15T22:49:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM030",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-14T06:42:00",
+    "stakeholder_type": "ngo",
+    "full_text": "Please clarify what constitutes 'material disclosures' under this bill.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "PS25035-B001-COM031",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-16T20:15:00",
+    "stakeholder_type": "academic",
+    "full_text": "Clause 3 should include a grace period for first-time violations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM032",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-16T03:40:00",
+    "stakeholder_type": "industry",
+    "full_text": "The turnover threshold should be increased to ₹50 crore from the current limit.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM033",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-14T11:23:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Concerned about data security measures for sensitive corporate information.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM034",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-15T01:56:00",
+    "stakeholder_type": "citizen",
+    "full_text": "What support will be provided to companies lacking technical expertise?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM035",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-13T16:38:00",
+    "stakeholder_type": "industry",
+    "full_text": "For clause 3: Clause 3 should include a grace period for first-time violations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM036",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-16T07:04:00",
+    "stakeholder_type": "government_body",
+    "full_text": "The penalties seem disproportionate to the violation severity.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM037",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-17T04:39:00",
+    "stakeholder_type": "academic",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM038",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-12T08:20:00",
+    "stakeholder_type": "academic",
+    "full_text": "Please clarify what constitutes 'material disclosures' under this bill.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "PS25035-B001-COM039",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-18T12:33:00",
+    "stakeholder_type": "government_body",
+    "full_text": "This will increase operational costs significantly without proportional benefits.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM040",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-16T02:06:00",
+    "stakeholder_type": "industry",
+    "full_text": "What support will be provided to companies lacking technical expertise?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM041",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-13T15:33:00",
+    "stakeholder_type": "ngo",
+    "full_text": "This bill addresses long-standing issues in corporate accountability. Excellent move.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM042",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-14T20:51:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "What support will be provided to companies lacking technical expertise?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM043",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-15T11:41:00",
+    "stakeholder_type": "industry",
+    "full_text": "For clause 3: Clause 3 should include a grace period for first-time violations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM044",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-17T01:55:00",
+    "stakeholder_type": "industry",
+    "full_text": "Concerned about data security measures for sensitive corporate information.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM045",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-12T19:06:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM046",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-18T20:58:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Implementation timeline is too aggressive for most organizations to adapt.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM047",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-13T04:51:00",
+    "stakeholder_type": "government_body",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM048",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-13T23:34:00",
+    "stakeholder_type": "citizen",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM049",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-18T13:16:00",
+    "stakeholder_type": "industry",
+    "full_text": "Digital standardization is crucial for regulatory efficiency. Full support.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM050",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-14T08:31:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Implementation timeline is too aggressive for most organizations to adapt.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM051",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-12T00:48:00",
+    "stakeholder_type": "industry",
+    "full_text": "Implementation timeline is too aggressive for most organizations to adapt.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM052",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-14T12:59:00",
+    "stakeholder_type": "government_body",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM053",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-15T01:59:00",
+    "stakeholder_type": "citizen",
+    "full_text": "Concerned about data security measures for sensitive corporate information.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM054",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-12T16:58:00",
+    "stakeholder_type": "government_body",
+    "full_text": "For clause 3: Phased compliance timeline को 6 months से बढ़ाकर 12 months करना चाहिए।",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM055",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-18T00:31:00",
+    "stakeholder_type": "industry",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM056",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-15T18:25:00",
+    "stakeholder_type": "citizen",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM057",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-12T08:53:00",
+    "stakeholder_type": "government_body",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM058",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-15T06:12:00",
+    "stakeholder_type": "industry",
+    "full_text": "This will increase operational costs significantly without proportional benefits.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM059",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-13T20:19:00",
+    "stakeholder_type": "government_body",
+    "full_text": "Implementation timeline is too aggressive for most organizations to adapt.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM060",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-16T02:31:00",
+    "stakeholder_type": "industry",
+    "full_text": "Suggest extending the compliance timeline from 30 days to 60 days for better implementation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM061",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-18T10:58:00",
+    "stakeholder_type": "ngo",
+    "full_text": "The technical specifications for machine-readable format need clarification.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM062",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-15T15:32:00",
+    "stakeholder_type": "ngo",
+    "full_text": "The penalties seem disproportionate to the violation severity.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM063",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-12T03:37:00",
+    "stakeholder_type": "citizen",
+    "full_text": "Phased compliance timeline को 6 months से बढ़ाकर 12 months करना चाहिए।",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM064",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-14T14:26:00",
+    "stakeholder_type": "government_body",
+    "full_text": "This will increase operational costs significantly without proportional benefits.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM065",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-13T05:23:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Suggest extending the compliance timeline from 30 days to 60 days for better implementation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM066",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-13T01:12:00",
+    "stakeholder_type": "ngo",
+    "full_text": "बहुत ज्यादा compliance burden hai - small businesses ke liye mushkil hoga.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM067",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-14T09:19:00",
+    "stakeholder_type": "industry",
+    "full_text": "This provision will significantly improve transparency in corporate reporting.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM068",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-17T05:15:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "This bill addresses long-standing issues in corporate accountability. Excellent move.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM069",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-14T05:33:00",
+    "stakeholder_type": "ngo",
+    "full_text": "Please clarify what constitutes 'material disclosures' under this bill.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "PS25035-B001-COM070",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-15T01:04:00",
+    "stakeholder_type": "industry",
+    "full_text": "The penalties seem disproportionate to the violation severity.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM071",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-12T00:37:00",
+    "stakeholder_type": "citizen",
+    "full_text": "The penalties seem disproportionate to the violation severity.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM072",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-12T17:33:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "The penalties seem disproportionate to the violation severity.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM073",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-14T23:44:00",
+    "stakeholder_type": "industry",
+    "full_text": "This bill addresses long-standing issues in corporate accountability. Excellent move.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM074",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-18T16:16:00",
+    "stakeholder_type": "academic",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM075",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-18T14:03:00",
+    "stakeholder_type": "academic",
+    "full_text": "The turnover threshold should be increased to ₹50 crore from the current limit.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM076",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-17T06:54:00",
+    "stakeholder_type": "government_body",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM077",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-15T06:17:00",
+    "stakeholder_type": "ngo",
+    "full_text": "Clause 3 should include a grace period for first-time violations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM078",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-13T12:04:00",
+    "stakeholder_type": "government_body",
+    "full_text": "The penalties seem disproportionate to the violation severity.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM079",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-17T01:58:00",
+    "stakeholder_type": "citizen",
+    "full_text": "Replace 'administrative penalties' with 'warning notices' for initial non-compliance.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM080",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-14T06:17:00",
+    "stakeholder_type": "ngo",
+    "full_text": "This will increase operational costs significantly without proportional benefits.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM081",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-16T07:31:00",
+    "stakeholder_type": "industry",
+    "full_text": "Suggest extending the compliance timeline from 30 days to 60 days for better implementation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM082",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-18T07:09:00",
+    "stakeholder_type": "industry",
+    "full_text": "How will the digital infrastructure handle the volume of submissions from all companies?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM083",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-15T21:57:00",
+    "stakeholder_type": "academic",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM084",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-12T09:29:00",
+    "stakeholder_type": "ngo",
+    "full_text": "The penalties seem disproportionate to the violation severity.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM085",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-12T18:27:00",
+    "stakeholder_type": "academic",
+    "full_text": "Suggest extending the compliance timeline from 30 days to 60 days for better implementation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM086",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-17T17:10:00",
+    "stakeholder_type": "government_body",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM087",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-17T18:35:00",
+    "stakeholder_type": "ngo",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM088",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C3",
+    "timestamp": "2023-07-14T04:52:00",
+    "stakeholder_type": "government_body",
+    "full_text": "For clause 3: Suggest extending the compliance timeline from 30 days to 60 days for better implementation.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM089",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-13T08:13:00",
+    "stakeholder_type": "ngo",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM090",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C1",
+    "timestamp": "2023-07-17T04:19:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "Clause 3 should include a grace period for first-time violations.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "PS25035-B001-COM091",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-18T07:38:00",
+    "stakeholder_type": "ngo",
+    "full_text": "The compliance burden on small companies will be excessive with these requirements.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM092",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C4",
+    "timestamp": "2023-07-13T13:06:00",
+    "stakeholder_type": "ngo",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM093",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-18T08:42:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "बहुत ज्यादा compliance burden hai - small businesses ke liye mushkil hoga.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM094",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-14T01:40:00",
+    "stakeholder_type": "law_firm",
+    "full_text": "यह bill bahut अच्छा है for transparency and accountability.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM095",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-15T17:30:00",
+    "stakeholder_type": "ngo",
+    "full_text": "Registrar की powers और responsibilities को clearly define करना होगा।",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "PS25035-B001-COM096",
+    "bill_id": "PS25035-B001",
+    "clause_referred": null,
+    "timestamp": "2023-07-12T10:03:00",
+    "stakeholder_type": "ngo",
+    "full_text": "Strongly support this digital initiative - it's time to modernize our corporate filings.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "PS25035-B001-COM097",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-15T04:33:00",
+    "stakeholder_type": "government_body",
+    "full_text": "The technical specifications for machine-readable format need clarification.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM098",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-14T16:54:00",
+    "stakeholder_type": "academic",
+    "full_text": "The technical specifications for machine-readable format need clarification.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "PS25035-B001-COM099",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C5",
+    "timestamp": "2023-07-13T17:51:00",
+    "stakeholder_type": "industry",
+    "full_text": "बहुत ज्यादा compliance burden hai - small businesses ke liye mushkil hoga.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "PS25035-B001-COM100",
+    "bill_id": "PS25035-B001",
+    "clause_referred": "PS25035-B001-C2",
+    "timestamp": "2023-07-17T17:26:00",
+    "stakeholder_type": "government_body",
+    "full_text": "Digital standardization is crucial for regulatory efficiency. Full support.",
+    "stance": "support"
+  }
+]
