@@ -1,0 +1,42 @@
+{
+"bill_id": "PS25035-B003",
+"title": "National EdTech Standards and Data Protection Bill",
+"ministry": "Ministry of Education",
+"published_date": "2024-02-21",
+"summary": "Sets standards for educational technology platforms, including data protection, interoperability, and minimum pedagogical requirements.",
+"clauses": [
+{
+"clause_id": "PS25035-B003-C1",
+"clause_number": "1",
+"clause_text": "EdTech platforms used by recognised educational institutions must implement baseline data protection measures and secure parental consent for minor users.",
+"keywords": ["data protection", "parental consent", "edtech"]
+},
+{
+"clause_id": "PS25035-B003-C2",
+"clause_number": "1.1",
+"clause_text": "Platforms shall support interoperability with the national student identifier standard to enable portability of academic records.",
+"keywords": ["interoperability", "student identifier", "portability"]
+},
+{
+"clause_id": "PS25035-B003-C3",
+"clause_number": "2",
+"clause_text": "Institutions must validate that third-party content meets pedagogical quality criteria prior to procurement and retain procurement records for audit.",
+"keywords": ["compliance", "procurement", "pedagogy"]
+},
+{
+"clause_id": "PS25035-B003-C4",
+"clause_number": "3",
+"clause_text": "Non-compliance with data protection or quality standards may result in suspension of platform use and administrative fines.",
+"keywords": ["penalty", "suspension", "data quality"]
+},
+{
+"clause_id": "PS25035-B003-C5",
+"clause_number": "4",
+"clause_text": "Small educational service providers shall be eligible for technical assistance and time-bound compliance plans as determined by the ministry.",
+"keywords": ["exemption", "assistance", "compliance plan"]
+}
+],
+"tags": ["education", "data privacy"],
+"expected_impact": "Improves learner data safety and fosters interoperable educational ecosystems while supporting small providers.",
+"jurisdiction": "India"
+}
