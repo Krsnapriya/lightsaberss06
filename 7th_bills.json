@@ -38,7 +38,7 @@
   {
     "comment_id": "B007-COM005",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-16T10:30:00Z",
     "stakeholder_type": "academic",
     "full_text": "This bill effectively balances economic incentives with environmental accountability, creating a model framework.",
@@ -74,7 +74,7 @@
   {
     "comment_id": "B007-COM009",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-17T14:50:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Yeh bill accha hai par implementation strong honi chahiye. Green projects ko real boost milega.",
@@ -119,7 +119,7 @@
   {
     "comment_id": "B007-COM014",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-19T11:40:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Compliance cost ultimately consumers ko bear karna padega. Taxes badhenge yeh soch kar oppose karta hoon.",
@@ -164,7 +164,7 @@
   {
     "comment_id": "B007-COM019",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-21T09:15:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Green infrastructure development is essential for our future. Fully support this initiative.",
@@ -209,7 +209,7 @@
   {
     "comment_id": "B007-COM024",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-18T15:45:00Z",
     "stakeholder_type": "ngo",
     "full_text": "This bill doesn't go far enough. Tax incentives should require carbon neutrality commitments.",
@@ -254,7 +254,7 @@
   {
     "comment_id": "B007-COM029",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-16T17:40:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Green infrastructure ka concept accha hai lekin implementation mein corruption na ho iska darr hai.",
@@ -299,7 +299,7 @@
   {
     "comment_id": "B007-COM034",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-21T20:35:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Sustainable infrastructure is good but who will monitor these projects? Transparency chahiye.",
@@ -344,7 +344,7 @@
   {
     "comment_id": "B007-COM039",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-19T23:30:00Z",
     "stakeholder_type": "government_body",
     "full_text": "Inter-ministerial coordination will be required for effective implementation of this scheme.",
@@ -389,7 +389,7 @@
   {
     "comment_id": "B007-COM044",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-17T15:35:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Green projects ke liye tax benefits acchi baat hai. Pollution kam karna zaroori hai.",
@@ -434,7 +434,7 @@
   {
     "comment_id": "B007-COM049",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-15T08:40:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Compliance burden badhega aur final cost public ko pay karna padega. Yeh bill oppose karta hoon.",
@@ -479,7 +479,7 @@
   {
     "comment_id": "B007-COM054",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-20T16:35:00Z",
     "stakeholder_type": "ngo",
     "full_text": "This bill favors large corporations over community initiatives. Needs better balance.",
@@ -524,7 +524,7 @@
   {
     "comment_id": "B007-COM059",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-18T08:30:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Green infrastructure se long-term mein savings hongi. Support karta hoon yeh bill.",
@@ -569,7 +569,7 @@
   {
     "comment_id": "B007-COM064",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-16T16:25:00Z",
     "stakeholder_type": "government_body",
     "full_text": "Inter-departmental committee should be established to oversee implementation.",
@@ -614,7 +614,7 @@
   {
     "comment_id": "B007-COM069",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-21T09:20:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Monitoring mechanisms strong honi chahiye. Taxpayers ka paisa waste nahi hona chahiye.",
@@ -659,7 +659,7 @@
   {
     "comment_id": "B007-COM074",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-19T17:15:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Green projects ke liye incentives dekar government ne accha step liya hai. Support karta hoon.",
@@ -704,7 +704,7 @@
   {
     "comment_id": "B007-COM079",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-17T09:10:00Z",
     "stakeholder_type": "ngo",
     "full_text": "This bill lacks ambition. Should require net-zero emissions for certified projects.",
@@ -749,7 +749,7 @@
   {
     "comment_id": "B007-COM084",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-15T17:05:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Implementation ke liye proper training aur awareness programs hone chahiye. Tab jake success milegi.",
@@ -794,7 +794,7 @@
   {
     "comment_id": "B007-COM089",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-20T08:00:00Z",
     "stakeholder_type": "ngo",
     "full_text": "Bill needs stronger provisions for protecting biodiversity in green infrastructure projects.",
@@ -839,7 +839,7 @@
   {
     "comment_id": "B007-COM094",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-18T15:55:00Z",
     "stakeholder_type": "citizen",
     "full_text": "Green technology promotion acchi baat hai lekin rural areas mein awareness kam hai. Education zaroori hai.",
@@ -884,7 +884,7 @@
   {
     "comment_id": "B007-COM099",
     "bill_id": "PS25035-B007",
-    "clause_referred": null,
+    "clause_referred": "PS25035-B007-C5",
     "timestamp": "2020-12-16T08:50:00Z",
     "stakeholder_type": "government_body",
     "full_text": "Implementation timeline should be staggered across states to manage administrative capacity.",
