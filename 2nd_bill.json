@@ -1,0 +1,42 @@
+{
+"bill_id": "PS25035-B002",
+"title": "Road Freight Safety and Electronic Logging Bill",
+"ministry": "Ministry of Road Transport",
+"published_date": "2021-11-03",
+"summary": "Mandates electronic logging and safety systems for commercial freight vehicles to enhance road safety and enforce driver hours limits.",
+"clauses": [
+{
+"clause_id": "PS25035-B002-C1",
+"clause_number": "1",
+"clause_text": "All heavy commercial freight vehicles operating on national and state highways must be fitted with approved electronic logging devices to record driver hours and vehicle telemetry.",
+"keywords": ["electronic logging", "telemetry", "vehicle equipment"]
+},
+{
+"clause_id": "PS25035-B002-C2",
+"clause_number": "2",
+"clause_text": "Operators shall ensure drivers do not exceed statutory driving hours; breaches shall result in fines and temporary suspension of operating permits.",
+"keywords": ["penalty", "driving hours", "operating permits"]
+},
+{
+"clause_id": "PS25035-B002-C3",
+"clause_number": "3",
+"clause_text": "Transport companies must submit monthly aggregate compliance summaries electronically to the transport authority.",
+"keywords": ["reporting", "monthly summary", "authority"]
+},
+{
+"clause_id": "PS25035-B002-C4",
+"clause_number": "4",
+"clause_text": "Small carriers operating fewer than five vehicles may apply for conditional exemptions subject to alternate safety audits.",
+"keywords": ["exemption", "small carrier", "safety audit"]
+},
+{
+"clause_id": "PS25035-B002-C5",
+"clause_number": "5",
+"clause_text": "The central authority shall publish annual statistics on compliance, incidents, and enforcement actions.",
+"keywords": ["reporting", "statistics", "enforcement"]
+}
+],
+"tags": ["transport safety", "logistics"],
+"expected_impact": "Reduces fatigue-related accidents and improves enforcement of commercial transport regulations.",
+"jurisdiction": "India"
+}
