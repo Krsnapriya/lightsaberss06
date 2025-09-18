@@ -1,0 +1,902 @@
+[
+  {
+    "comment_id": "clauses-COM021",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T12:11:23.981195",
+    "stakeholder_type": "academic",
+    "full_text": "Academic comment: Support: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "tags-COM032",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-25T01:45:35.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "As a citizen, please clarify ki kaunsa timeline applicable hoga,  Please clarify the scope and enforcement timeline. (submitted by Payne-Jones)",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "ministry-COM076",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T13:21:25.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Bahut zyada burden lagega, Official comment: Need clarification on whether thresholds apply to consolidated groups. Could the registrar publish implementation guidance?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "tags-COM059",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T05:18:16.983704",
+    "stakeholder_type": "industry",
+    "full_text": "From an industry perspective, We oppose this because it creates undue burden for smaller firms. Could the registrar publish implementation guidance?",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "clauses-COM071",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T19:38:32.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "As a citizen, Please clarify the scope and enforcement timeline. However, i am concerned that Concerned about operational readiness and resourcing for quarterly reporting.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "summary-COM026",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T11:40:30.981195",
+    "stakeholder_type": "ngo",
+    "full_text": "NGO submission: Suggest specific edits to clause language to avoid ambiguity. (submitted by Martinez LLC)",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "jurisdiction-COM077",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T18:29:13.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "On behalf of clients, Major implementation concerns: capacity of registrars and data handling at scale.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "summary-COM016",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-25T04:34:21.981195",
+    "stakeholder_type": "law_firm",
+    "full_text": "Counsel's note: We oppose this because it creates undue burden for smaller firms. (submitted by Blake-Brown)",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "bill_id-COM008",
+    "bill_id": "bill_id",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T08:06:46.981195",
+    "stakeholder_type": "citizen",
+    "full_text": "I am concerned that Propose an amendment to ease phasing: exempt entities below INR 5 crore turnover",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "bill_id-COM028",
+    "bill_id": "bill_id",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T17:25:49.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: We welcome this step; it will enhance transparency and reduce reconciliation work. (submitted by Rich LLC)",
+    "stance": "support"
+  },
+  {
+    "comment_id": "title-COM022",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T23:23:00.981195",
+    "stakeholder_type": "academic",
+    "full_text": "Study-based observation: Major implementation concerns: capacity of registrars and data handling at scale. Could the registrar publish implementation guidance?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "title-COM029",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T20:50:03.981195",
+    "stakeholder_type": "ngo",
+    "full_text": "Civil society note: Opposed: the penalties are disproportionate and lack a fair appeal mechanism. (submitted by David-Watts)",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "jurisdiction-COM033",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T12:22:50.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Concerned about operational readiness and resourcing for quarterly reporting. Could the registrar publish implementation guidance?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "clauses-COM067",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T11:18:56.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: We welcome this step; it will enhance transparency and reduce reconciliation work. (submitted by Nguyen-Hines)",
+    "stance": "support"
+  },
+  {
+    "comment_id": "clauses-COM039",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T13:00:00.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "I am concerned that Suggest specific edits to clause language to avoid ambiguity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "published_date-COM078",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T02:01:16.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Regulatory input: Need clarification on whether thresholds apply to consolidated groups.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "expected_impact-COM063",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T04:35:11.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Regulatory input: Opposed: the penalties are disproportionate and lack a fair appeal mechanism.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "published_date-COM081",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T12:23:36.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "I am concerned that Major implementation concerns: capacity of registrars and data handling at scale. However, i am concerned that We oppose this because it creates undue burden for smaller firms.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "jurisdiction-COM068",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T11:00:54.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "From the public's perspective, Support: aligns with digitalisation goals and benefits compliance clarity. (submitted by Lambert-Bautista)",
+    "stance": "support"
+  },
+  {
+    "comment_id": "expected_impact-COM044",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T03:05:51.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "From the public's perspective, Opposed: the penalties are disproportionate and lack a fair appeal mechanism.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "ministry-COM091",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T03:28:01.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "As an NGO focused on transparency, Suggest specific edits to clause language to avoid ambiguity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "expected_impact-COM070",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T13:34:18.983704",
+    "stakeholder_type": "academic",
+    "full_text": "Academic comment: Support: aligns with digitalisation goals and benefits compliance clarity. (submitted by Mccullough and Sons)",
+    "stance": "support"
+  },
+  {
+    "comment_id": "ministry-COM069",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T03:30:30.983704",
+    "stakeholder_type": "industry",
+    "full_text": "From an industry perspective, Major implementation concerns: capacity of registrars and data handling at scale. How will exemptions be computed in practice?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "jurisdiction-COM084",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T00:56:40.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: Please clarify the scope and enforcement timeline.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "ministry-COM057",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T23:40:52.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "Bahut zyada burden lagega, As a citizen, Opposed: the penalties are disproportionate and lack a fair appeal mechanism. (submitted by Braun and Sons) How will exemptions be computed in practice?",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "published_date-COM052",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T07:52:33.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Propose an amendment to ease phasing: cap penalty at '1% of annual turnover'",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "expected_impact-COM009",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T02:03:33.981195",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: Suggest specific edits to clause language to avoid ambiguity. Please provide examples or a template for the machine-readable format.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "title-COM010",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T00:41:10.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Concerned about operational readiness and resourcing for quarterly reporting. How will exemptions be computed in practice?",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "ministry-COM079",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T00:34:53.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "NGO submission: Propose an amendment to ease phasing: replace '30 days' with '60 days'",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "tags-COM061",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T10:46:25.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "Please clarify ki kaunsa timeline applicable hoga, I am concerned that Propose an amendment to ease phasing: clarify 'data provenance' with standard schema reference",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "jurisdiction-COM058",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T11:28:43.983704",
+    "stakeholder_type": "industry",
+    "full_text": "As an industry representative, Propose an amendment to ease phasing: clarify 'data provenance' with standard schema reference (submitted by Peck-Spence)",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "title-COM030",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T10:47:02.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "NGO submission: Opposed: the penalties are disproportionate and lack a fair appeal mechanism. Could the registrar publish implementation guidance?",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "tags-COM048",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T15:48:50.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Propose an amendment to ease phasing: clarify 'data provenance' with standard schema reference (submitted by Nelson, Hampton and Miles) Could the registrar publish implementation guidance?",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "tags-COM094",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T22:20:21.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "As a citizen, We welcome this step; it will enhance transparency and reduce reconciliation work.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "jurisdiction-COM041",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T23:02:07.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Counsel's note: Opposed: the penalties are disproportionate and lack a fair appeal mechanism.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "title-COM017",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T02:21:09.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: We welcome this step; it will enhance transparency and reduce reconciliation work. (submitted by Trujillo-Adkins)",
+    "stance": "support"
+  },
+  {
+    "comment_id": "expected_impact-COM006",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T12:35:03.981195",
+    "stakeholder_type": "ngo",
+    "full_text": "Civil society note: Please clarify the scope and enforcement timeline. Please provide examples or a template for the machine-readable format.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "ministry-COM065",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T20:26:02.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Opposed: the penalties are disproportionate and lack a fair appeal mechanism.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "ministry-COM004",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T16:47:52.981195",
+    "stakeholder_type": "law_firm",
+    "full_text": "On behalf of clients, We oppose this because it creates undue burden for smaller firms.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "tags-COM066",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T03:18:50.983704",
+    "stakeholder_type": "academic",
+    "full_text": "From a research perspective, We welcome this step; it will enhance transparency and reduce reconciliation work. Please provide examples or a template for the machine-readable format.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "summary-COM005",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T16:09:36.981195",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: Major implementation concerns: capacity of registrars (isse compliance aasaan hogi) and data handling at scale.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "expected_impact-COM099",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T14:18:37.985708",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: We oppose this because it creates undue burden for smaller firms. (submitted by Wright, Ray and Newman)",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "summary-COM088",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T19:43:09.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "From the public's perspective, Need clarification on whether thresholds apply to consolidated groups. (submitted by Mullins, Howard and Cabrera)",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "bill_id-COM025",
+    "bill_id": "bill_id",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T13:54:27.981195",
+    "stakeholder_type": "industry",
+    "full_text": "As an industry representative, Propose an amendment to ease phasing: exempt entities below INR 5 crore turnover (submitted by Kelley, Wilson and Franklin) However, support: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "expected_impact-COM046",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T12:04:27.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Counsel's note: Major implementation concerns: capacity of registrars and data handling at scale.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "ministry-COM019",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T21:50:34.981195",
+    "stakeholder_type": "ngo",
+    "full_text": "Civil society note: We welcome this step; it will enhance transparency and reduce reconciliation work.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "summary-COM054",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T22:08:05.983704",
+    "stakeholder_type": "academic",
+    "full_text": "Study-based observation: We oppose this because it creates undue burden for smaller firms.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "jurisdiction-COM003",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T07:27:21.981195",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: Suggest specific edits to clause language to avoid ambiguity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "ministry-COM036",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T02:17:25.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Government submission: We oppose this because it creates undue burden for smaller firms. (submitted by Garcia-Decker) Please provide examples or a template for the machine-readable format.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "expected_impact-COM031",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-25T00:37:04.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Yeh bahut useful hai, On behalf of clients, We oppose this because it creates undue burden for smaller firms.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "ministry-COM090",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T15:58:31.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: We oppose this because it creates undue burden for smaller firms. Please provide examples or a template for the machine-readable format.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "title-COM055",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T10:35:25.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "As an NGO focused on transparency, Support: aligns with digitalisation goals and benefits compliance clarity. How will exemptions be computed in practice?",
+    "stance": "support"
+  },
+  {
+    "comment_id": "clauses-COM035",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T19:25:36.983704",
+    "stakeholder_type": "industry",
+    "full_text": "As an industry representative, Support: aligns with digitalisation goals and benefits compliance clarity. However, propose an amendment to ease phasing: replace '30 days' with '60 days' (implementation tough hai bhai).",
+    "stance": "support"
+  },
+  {
+    "comment_id": "jurisdiction-COM062",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T14:08:26.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "Civil society note: We object to this because it creates undue burden for smaller firms.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "expected_impact-COM100",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T19:04:38.985708",
+    "stakeholder_type": "law_firm",
+    "full_text": "On behalf of clients, please clarify ki kaunsa timeline applicable hoga,  Support: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "summary-COM037",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T02:52:35.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "Civil society note: Opposed: the penalties are disproportionate and lack a fair appeal mechanism.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "published_date-COM018",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T20:27:24.981195",
+    "stakeholder_type": "citizen",
+    "full_text": "As a citizen, please clarify ki kaunsa timeline applicable hoga,  Opposed: the penalties are disproportionate and lack a fair appeal mechanism. Please provide examples or a template for the machine-readable format.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "tags-COM049",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T03:53:05.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Propose an amendment to ease phasing: clarify 'data provenance' with standard schema reference How will exemptions be computed in practice?",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "jurisdiction-COM038",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T09:25:24.983704",
+    "stakeholder_type": "academic",
+    "full_text": "Study-based observation: Major implementation concerns: capacity of registrars and data handling at scale. However, from a research perspective, Need clarification on whether thresholds apply to consolidated groups.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "title-COM082",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T04:21:13.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Counsel's note: Opposed: the penalties are disproportionate and lack a fair appeal mechanism. However, aligns with digitalisation goals and benefits compliance clarity. Please provide examples or a template for the machine-readable format. (thoda relax kar do).",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "ministry-COM043",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T06:04:27.983704",
+    "stakeholder_type": "academic",
+    "full_text": "From a research perspective, Opposed: the penalties are disproportionate and lack a fair appeal mechanism. Could the registrar publish implementation guidance?",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "ministry-COM095",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-25T08:28:03.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: We welcome this step; it will enhance transparency and reduce reconciliation work. (submitted by James, Roberts and Taylor) However, cap penalty at '1% of annual turnover'",
+    "stance": "support"
+  },
+  {
+    "comment_id": "clauses-COM015",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T19:50:28.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Bahut zyada burden lagega, Regulatory input: endorse: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "expected_impact-COM013",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T00:04:55.981195",
+    "stakeholder_type": "academic",
+    "full_text": "Study-based observation: favour: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "ministry-COM023",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T12:43:52.981195",
+    "stakeholder_type": "industry",
+    "full_text": "As an industry representative, Need clarification on whether thresholds apply to consolidated groups. However, opposed: the penalties are disproportionate and lack a fair appeal mechanism. (submitted by Brown Group) How will exemptions be computed in practice?",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "published_date-COM083",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T20:55:00.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "From the public's perspective, Major implementation concerns: capacity of registrars and data handling at scale. (submitted by Lee Inc) (thoda relax kar do).",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "tags-COM093",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T20:07:33.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "NGO submission: Opposed: the penalties are disproportionate and lack a fair appeal mechanism. Please provide examples or a template for the machine-readable format.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "summary-COM007",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T18:57:23.981195",
+    "stakeholder_type": "academic",
+    "full_text": "Academic comment: Support: aligns with digitalisation goals and benefits compliance clarity. (submitted by Park Ltd)",
+    "stance": "support"
+  },
+  {
+    "comment_id": "title-COM027",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T00:35:58.981195",
+    "stakeholder_type": "citizen",
+    "full_text": "From the public's perspective, Opposed: the penalties are disproportionate and lack a fair appeal mechanism.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "bill_id-COM047",
+    "bill_id": "bill_id",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T16:14:07.983704",
+    "stakeholder_type": "industry",
+    "full_text": "As an industry representative, Suggest specific edits to clause language to avoid ambiguity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "bill_id-COM080",
+    "bill_id": "bill_id",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T10:18:33.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "On behalf of clients, Support: aligns with digitalisation goals and benefits compliance clarity. (submitted by Fox, Russell and Gentry)",
+    "stance": "support"
+  },
+  {
+    "comment_id": "tags-COM089",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T07:05:09.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "NGO submission: Opposed: the penalties are disproportionate and lack a fair appeal mechanism. (implementation tough hai bhai).",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "clauses-COM012",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T13:26:03.981195",
+    "stakeholder_type": "industry",
+    "full_text": "From an industry perspective, Suggest specific edits to clause language to avoid ambiguity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "ministry-COM098",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T05:39:08.985708",
+    "stakeholder_type": "ngo",
+    "full_text": "NGO submission: Support: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "jurisdiction-COM020",
+    "bill_id": "jurisdiction",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T01:46:46.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Yeh bahut useful hai, Official comment: We oppose this because it creates undue burden for smaller firms.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "clauses-COM050",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T13:51:11.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "As an NGO focused on transparency, We oppose this because it creates undue burden for smaller firms. (submitted by Rose-Rodriguez)",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "summary-COM064",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T06:44:41.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "As an NGO focused on transparency, Concerned about operational readiness and resourcing for quarterly reporting. However, need clarification on whether thresholds apply to consolidated groups. (submitted by Walker, Peterson and Moore) Please provide examples or a template for the machine-readable format.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "ministry-COM060",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T18:44:25.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Regulatory input: Suggest specific edits to clause language to avoid ambiguity. How will exemptions be computed in practice?",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "summary-COM092",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T07:16:08.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "On behalf of clients, Propose an amendment to ease phasing: cap penalty at '1% of annual turnover' Please provide examples or a template for the machine-readable format.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "published_date-COM073",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-19T01:06:14.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "From the public's perspective, We oppose this because it creates undue burden for smaller firms. (isse compliance aasaan hogi).",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "expected_impact-COM045",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T15:37:14.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: Suggest specific edits to clause language to avoid ambiguity. However, need clarification on whether thresholds apply to consolidated groups. Could the registrar publish implementation guidance?",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "clauses-COM074",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T17:47:30.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Concerned about operational readiness and resourcing for quarterly reporting. (submitted by Gardner-Garcia)",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "summary-COM053",
+    "bill_id": "summary",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T22:14:20.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: Opposed: the penalties are disproportionate and lack a fair appeal mechanism. However, major implementation concerns: capacity of registrars and data handling at scale. (submitted by Perkins PLC) Please provide examples or a template for the machine-readable format.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "clauses-COM051",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T17:04:44.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: Propose an amendment to ease phasing: exempt entities below INR 5 crore turnover",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "ministry-COM042",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T13:28:32.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "I am concerned that We oppose this because it creates undue burden for smaller firms. Could the registrar publish implementation guidance?",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "clauses-COM002",
+    "bill_id": "clauses",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T03:22:00.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Regulatory input: We oppose this because it creates undue burden for smaller firms.",
+    "stance": "oppose"
+  },
+  {
+    "comment_id": "ministry-COM011",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T13:49:44.981195",
+    "stakeholder_type": "law_firm",
+    "full_text": "Legal submission: Support: aligns with digitalisation goals and benefits compliance clarity. Please provide examples or a template for the machine-readable format. (thoda relax kar do).",
+    "stance": "support"
+  },
+  {
+    "comment_id": "ministry-COM086",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-25T08:12:04.983704",
+    "stakeholder_type": "government_body",
+    "full_text": "Government submission: Support: aligns with digitalisation goals and (yeh bahut useful hai) benefits compliance clarity. How will exemptions be computed in practice?",
+    "stance": "support"
+  },
+  {
+    "comment_id": "published_date-COM056",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T18:41:54.983704",
+    "stakeholder_type": "academic",
+    "full_text": "Study-based observation: We welcome this step; it will enhance transparency and reduce reconciliation work.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "ministry-COM034",
+    "bill_id": "ministry",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T13:16:45.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "As a citizen, Concerned about operational readiness and resourcing for quarterly reporting. Please provide examples or a template for the machine-readable format.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "published_date-COM072",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-22T19:19:48.983704",
+    "stakeholder_type": "academic",
+    "full_text": "From a research perspective, Suggest specific edits to clause language to avoid ambiguity.",
+    "stance": "amendment_proposed"
+  },
+  {
+    "comment_id": "title-COM040",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T01:31:31.983704",
+    "stakeholder_type": "citizen",
+    "full_text": "I am concerned that Please clarify the scope and enforcement timeline.",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "expected_impact-COM001",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T20:03:08.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Please clarify ki kaunsa timeline applicable hoga, Regulatory input: Major implementation concerns: capacity of registrars and data handling at scale.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "expected_impact-COM014",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T04:56:03.981195",
+    "stakeholder_type": "government_body",
+    "full_text": "Official comment: We welcome this step; it will enhance transparency and reduce reconciliation work.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "expected_impact-COM075",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-23T20:49:10.983704",
+    "stakeholder_type": "academic",
+    "full_text": "Academic comment: Support: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "published_date-COM024",
+    "bill_id": "published_date",
+    "clause_referred": null,
+    "timestamp": "2025-09-25T03:15:31.981195",
+    "stakeholder_type": "citizen",
+    "full_text": "As a citizen, We welcome this step; it will enhance transparency and reduce reconciliation work.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "expected_impact-COM087",
+    "bill_id": "expected_impact",
+    "clause_referred": null,
+    "timestamp": "2025-09-18T16:09:17.983704",
+    "stakeholder_type": "ngo",
+    "full_text": "As an NGO focused on transparency, Support: aligns with digitalisation goals and benefits compliance clarity.",
+    "stance": "support"
+  },
+  {
+    "comment_id": "bill_id-COM096",
+    "bill_id": "bill_id",
+    "clause_referred": null,
+    "timestamp": "2025-09-20T04:28:52.985708",
+    "stakeholder_type": "industry",
+    "full_text": "Thoda relax kar do, Industry note: Need clarification on whether thresholds apply to consolidated groups. (submitted by Cook PLC)",
+    "stance": "clarification_requested"
+  },
+  {
+    "comment_id": "title-COM085",
+    "bill_id": "title",
+    "clause_referred": null,
+    "timestamp": "2025-09-21T18:43:33.983704",
+    "stakeholder_type": "law_firm",
+    "full_text": "Counsel's note: Major implementation concerns: capacity of registrars and data handling at scale.",
+    "stance": "implementation_concern"
+  },
+  {
+    "comment_id": "tags-COM097",
+    "bill_id": "tags",
+    "clause_referred": null,
+    "timestamp": "2025-09-24T00:02:53.985708",
+    "stakeholder_type": "academic",
+    "full_text": "Study-based observation: We oppose this because it creates undue burden for smaller firms. How will exemptions be computed in practice?",
+    "stance": "oppose"
+  }
+]

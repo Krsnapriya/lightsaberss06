@@ -1,0 +1,36 @@
+{
+"bill_id": "PS25035-B005",
+"title": "Financial Sector Cyber Resilience and Reporting Bill",
+"ministry": "Ministry of Finance",
+"published_date": "2022-05-09",
+"summary": "Requires financial firms to adopt minimum cyber resilience standards and report significant cyber incidents to a central authority.",
+"clauses": [
+{
+"clause_id": "PS25035-B005-C1",
+"clause_number": "1",
+"clause_text": "Regulated financial institutions must implement prescribed cyber resilience controls and submit periodic assurance statements to the regulator.",
+"keywords": ["cyber resilience", "assurance", "financial institutions"]
+},
+{
+"clause_id": "PS25035-B005-C2",
+"clause_number": "2",
+"clause_text": "Any cyber incident meeting defined materiality thresholds shall be reported to the central cyber authority within specified timelines.",
+"keywords": ["reporting", "incident", "materiality"]
+},
+{
+"clause_id": "PS25035-B005-C3",
+"clause_number": "3",
+"clause_text": "Failure to maintain required controls may attract monetary penalties and mandate remedial action plans subject to regulator approval.",
+"keywords": ["penalty", "remediation", "regulatory approval"]
+},
+{
+"clause_id": "PS25035-B005-C4",
+"clause_number": "4",
+"clause_text": "Smaller cooperative banks and non-bank financial entities may apply for scaled compliance frameworks proportionate to risk profiles.",
+"keywords": ["exemption", "scaled compliance", "risk-based"]
+}
+],
+"tags": ["finance", "cybersecurity"],
+"expected_impact": "Strengthens systemic resilience and provides regulators timely visibility into sector cyber risks.",
+"jurisdiction": "India"
+}
